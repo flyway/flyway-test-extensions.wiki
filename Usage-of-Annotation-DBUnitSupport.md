@@ -1,4 +1,3 @@
-
 ## Introduction 
 
 With the annotation you get the possibility to use some basic [DBUnit](http://www.dbunit.org/) features. 
@@ -9,8 +8,8 @@ See also the source code [DBUnitSupport.java](https://github.com/flyway/flyway-t
 
 ## Features 
 
- * *saveFileAfterRun*<br>specifiy the location of the export file. If the value is empty no table export can be done.<br>Should be used together with `saveTableAfterRun`.<br> Default value is *empty string*
+ * ***saveFileAfterRun***<br>specifiy the location of the export file. If the value is empty no table export can be done.<br>Should be used together with `saveTableAfterRun`.<br> Default value is *empty string*
 
- * *saveTableAfterRun*<br>Specify the tablename and the corresponding SQL select statement to store the result table result.<br> Default value is *a empty list*
+ * ***saveTableAfterRun***<br>Specify the tablename and the corresponding SQL select statement to store the result table result.<br> Default value is *a empty list*
 
- * *loadFileForRun*<br>Use a DBUnit command and a specifiy XML DBUnit file together.<br>For one file you must specify two entries one for the command and one for the locatioon of the file.<br>Example: "INSERT","mydir/mytestinserts.xml"<br> Default value is *a empty list*
+ * ***loadFileForRun***<br>Use a DBUnit command and a specifiy XML DBUnit file together.<br>For one file you must specify two entries one for the command and one for the locatioon of the file.<br>Example: "INSERT","mydir/mytestinserts.xml"<br> Default value is *a empty list*
