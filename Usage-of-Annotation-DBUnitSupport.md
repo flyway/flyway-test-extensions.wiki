@@ -4,7 +4,7 @@ With the annotation you get the possibility to use some basic [DBUnit](http://ww
  * insert of table content
  * store table content to XML files
 
-See also the source code [DBUnitSupport.java](https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-dbunit-test/src/main/java/com/googlecode/flyway/test/dbunit/DBUnitSupport.java)
+See also the source code [DBUnitSupport](https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-dbunit-test/src/main/java/com/googlecode/flyway/test/dbunit/DBUnitSupport.java)
 
 ## Features 
 
