@@ -47,5 +47,5 @@
 ## Flyway-Test-Extensions 1.5 (2012-01-29) 
 
 Initiale release with support for annotations
- * FlywayTest
- * [DBUnitSupport]
+ * [FlywayTest](./Usage-of-Annortation-FlywayTest)
+ * [DBUnitSupport](./Usage-of-Annotation-DBUnitSupport)
