@@ -2,7 +2,7 @@
 
 This interface must be implemented if the [http://code.google.com/p/flyway-test-extensions/source/browse/flyway-dbunit-test/src/main/java/com/googlecode/flyway/test/dbunit/DefaultDatabaseConnectionFactory.java DefaultDatabaseConnectionFactory] fit not for own uses. 
 
-This implementation must be part of the application context that are used inside the !ContextConfiguration.
+This implementation must be part of the application context that are used inside the ContextConfiguration.
 
 A example can be found 
 
