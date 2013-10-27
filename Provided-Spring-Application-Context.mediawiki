@@ -1,0 +1,61 @@
+= Provided Test Application Context =
+
+Test extension provide a set of application context definition that can be used for project test set up. 
+
+== single_applicationContext.xml ==
+
+Provided: since 1.0. Deprecated 
+
+Needed Properties Files: jdbc.properties, flyway.properties
+
+Source: [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/simple_applicationContext.xml simpleApplicationContext.xml Source].
+
+
+A small application context which contain complete test setup. 
+
+== flywayPropertiesContext.xml ==
+
+Provided: since 2.1 
+
+Needed Properties Files: flyway.properties
+
+Source: [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/flyawyPropertiesContext.xml flywayPropertiesContext.xml Source].
+
+
+A small application context which contain complete test setup using only values that are also supported from Flyway (see [https://github.com/flyway/flyway/blob/master/flyway-commandline/src/main/assembly/flyway.properties flyway.properties]) 
+
+== dataSourceSingleContext.xml ==
+
+Provided: since 2.1 
+
+Needed Properties Files: flyway.properties
+
+Source: [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/dataSourceSingleContext.xml dataSourceSingleContext.xml Source].
+
+
+A helper context to define data source definition for a flyway test setup. For data source definition apache dbcp !BasicDataSource will be used.
+The bean will be defined with name 'dataSource' and id 'dataSourceRef'. 
+
+== flywaySingleContext.xml ==
+
+Provided: since 2.1 
+
+Needed Properties Files: flyway.properties
+
+Source: [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/flywaySingleContext.xml flywaySingleContext.xml Source].
+
+
+A helper context which provide a instance of Flyway. The bean definition of the bean needs a data source bean that can be found with id 'dataSourceRef'
+The flyway bean have the id 'flyway'.
+
+== flywayContainerContext.xml ==
+
+Provided: since 2.1 
+
+Needed Properties Files: flyway.properties
+
+Source: [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/flywayContainerContext.xml flywayContainerContext.xml Source]
+
+
+A small application context which contain complete test setup using only values that are also supported from Flyway (see [https://github.com/flyway/flyway/blob/master/flyway-commandline/src/main/assembly/flyway.properties flyway.properties]). 
+This context import the context [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/flywaySingleContext.xml flywaySingleContext.xml] and [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/dataSourceSingleContext.xml dataSourceSingleContext.xml]
