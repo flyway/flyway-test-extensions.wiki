@@ -1,20 +1,20 @@
-= Introduction =
+##Introduction
 
-*flyway-spring-test* add a test annotation support *FlywayTest* you can use your Flyway installation scripts inside of unit tests to setup the database as you need.<br>
+**flyway-spring-test** add a test annotation support **FlywayTest** you can use your Flyway installation scripts inside of unit tests to setup the database as you need.<br>
 The annotation can be used on class and method level.
 
-The annotation can only be used if you are using [http://static.springsource.org/spring/docs/3.0.x/spring-framework-reference/html/testing.html spring-test]. For a easier startup _flyway-test-extension_ deliver a simple aplication context ready to use.<br>
-Inside the maven setup example you will configure the database connection and a basic directory for flyway SQL scripts. All provided application context can be found [ProvidedApplicationContext here].
+The annotation can only be used if you are using [spring-test](http://static.springsource.org/spring/docs/3.0.x/spring-framework-reference/html/testing.html). For a easier startup _flyway-test-extension_ deliver a simple aplication context ready to use.<br>
+Inside the maven setup example you will configure the database connection and a basic directory for flyway SQL scripts. All provided application context can be found [here](ProvidedApplicationContext).
 
-= Step by Step Integration =
+##Step by Step Integration
 
-A complete project that use __flyway-spring-test__ you will find [http://code.google.com/p/flyway-test-extensions/source/browse/#hg%2Fflyway-test-sample-spring3 flyway-test-sample-spring3].
+A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring3).
 
-== Maven Setup == 
-
+##Maven Setup
+---------------
 For your project under test we must extent your Maven pom.xml file. 
 
-First step we include the dependency to _flyway-spring-test_. 
+First step we include the dependency to *flyway-spring-test*. 
 The project will bring a set of dependencies so you additional only need dependency to junit and your database driver.
 
 {{{
