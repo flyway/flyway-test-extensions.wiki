@@ -17,7 +17,6 @@ For your project under test we must extent your Maven pom.xml file.
 First step we include the dependency to *flyway-spring-test*. 
 The project will bring a set of dependencies so you additional only need dependency to junit and your database driver.
 
-
     <dependency>
        <groupId>com.googlecode.flyway-test-extensions</groupId>
        <artifactId>flyway-spring-test</artifactId>
@@ -27,32 +26,32 @@ The project will bring a set of dependencies so you additional only need depende
 
 Second show a example Maven profile to run test again database H2.
 If you are use a different database use the database specific jdbc driver and jdbc URL. 
-{{{
-<profile>
-   <id>h2-test</id>
-   <build>
-      <plugins><plugin>
-	<groupId>org.apache.maven.plugins</groupId>
-	<artifactId>maven-surefire-plugin</artifactId>
-	<configuration>
-	   <systemPropertyVariables>
-	      <flyway.driver>org.h2.Driver</flyway.driver>
-	    <flyway.url>jdbc:h2:nio:${project.build.directory}/db/flywaytest.db</flyway.url>
-	      <flyway.user>h2_test</flyway.user>
-	      <flyway.password>h2_test</flyway.password>
-	      <flyway.locations>sampletest3</flyway.locations>
-	   </systemPropertyVariables>
-	   <threadCount>1</threadCount>
-	</configuration>
-	<goals>
-	   <goal>test</goal>
-	</goals>
-	<executions>
-	</executions>
-	</plugin></plugins>
-   </build>
-</profile>
-}}}
+
+    <profile>
+       <id>h2-test</id>
+       <build>
+          <plugins><plugin>
+	     <groupId>org.apache.maven.plugins</groupId>
+	     <artifactId>maven-surefire-plugin</artifactId>
+	     <configuration>
+	        <systemPropertyVariables>
+	           <flyway.driver>org.h2.Driver</flyway.driver>
+	           <flyway.url>jdbc:h2:nio:${project.build.directory}/db/flywaytest.db</flyway.url>
+	           <flyway.user>h2_test</flyway.user>
+	           <flyway.password>h2_test</flyway.password>
+	           <flyway.locations>sampletest3</flyway.locations>
+	        </systemPropertyVariables>
+	        <threadCount>1</threadCount>
+	     </configuration>
+	     <goals>
+	         <goal>test</goal>
+	     </goals>
+	     <executions> 
+	     </executions>
+	  </plugin>
+        </plugins>
+       </build>
+    </profile>
 
 The used system properties will be used from the [http://code.google.com/p/flyway-test-extensions/source/browse/flyway-spring-test/src/main/resources/context/flywayContainerContext.xml flywayContainerContext.xml] file of `flyway-spring-test`.
 
@@ -64,9 +63,8 @@ Used system properties:
  * flyway.locations - basic directory for the SQL installation and migration SQL statements. 
 
 To execute any test with H2 database call 
-{{{
-  mvn test -P h2-test
-}}}
+
+   mvn test -P h2-test
  
 == Test Implementation ==
 
