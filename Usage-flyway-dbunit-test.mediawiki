@@ -1,0 +1,138 @@
+
+= Introduction =
+
+*flyway-dbunit-test* add a test annotation support *DBUnitSupport* that can used together with annotation *FlywayTest*.<br>
+The new annotation can be used on class and method level.
+
+This annotation will be part of the project until DBunit will support a own annotation. The annotation only support a subset of the feature of DBUnit.
+
+The annotation can only be used if you are using [http://static.springsource.org/spring/docs/3.0.x/spring-framework-reference/html/testing.html spring-test]. For a easier startup _flyway-test-extension_ deliver a simple aplication context ready to use.<br>
+Inside the maven setup example you will configure the database connection and a basic directory for flyway SQL scripts.
+
+= Step by Step Integration =
+
+A complete project that use __flyway-dbunit-test__ you will find [http://code.google.com/p/flyway-test-extensions/source/browse/#hg%2Fflyway-test-sample-dbunit flyway-test-sample-dbunit].
+
+== Maven Setup == 
+
+For your project under test we must extent you Maven pom.xml file. 
+
+First step we include the dependency to _flyway-dbunit-test_. 
+The project will bring a set of dependencies so you additional only need dependency to junit and your database driver.
+
+{{{
+<dependency>
+   <groupId>com.googlecode.flyway-test-extensions</groupId>
+   <artifactId>flyway-dbunit-test</artifactId>
+   <version>2.2.1</version>
+   <scope>test</scope>
+</dependency>
+}}} 
+
+Second show a example Maven profile to run test again database H2.
+If you are use a different database use the database specific jdbc driver and jdbc URL. 
+{{{
+<profile>
+   <id>h2-test</id>
+   <build>
+      <plugins><plugin>
+	<groupId>org.apache.maven.plugins</groupId>
+	<artifactId>maven-surefire-plugin</artifactId>
+	<configuration>
+	   <systemPropertyVariables>
+	      <jdbc.driver>org.h2.Driver</jdbc.driver>
+	    <jdbc.url>jdbc:h2:nio:${project.build.directory}/db/flywaytest.db</jdbc.url>
+	      <jdbc.username>h2_test</jdbc.username>
+	      <jdbc.password>h2_test</jdbc.password>
+	      <flyway.locations>sampletest3</flyway.locations>
+	   </systemPropertyVariables>
+	   <threadCount>1</threadCount>
+	</configuration>
+	<goals>
+	   <goal>test</goal>
+	</goals>
+	<executions>
+	</executions>
+	</plugin></plugins>
+   </build>
+</profile>
+}}}
+
+The used system properties will be used from the [http://code.google.com/p/flyway-test-extensions/source/browse/flyway-spring-test/src/main/resources/context/simple_applicationContext.xml simple_applicationContext.xml] file of `flyway-spring-test`.
+
+Used system properties:
+ * jdbc.driver - name of the database jdbc driver
+ * jdbc.url - connection url for the database (without username and password)</br> here we use a H2 file dabasse with NIO and the database file will be created `inside target/db` directory
+ * jdbc.username - login user name for the database
+ * jdbc.password - login password for the database
+ * flyway.locations - basic directories for the SQL installation and migration SQL statements. 
+
+To execute any test with H2 database call 
+{{{
+  mvn test -P h2-test
+}}}
+ 
+== Test Implementation ==
+
+For the test implementation it is important to setup spring test execution. A implementation example you will find here [http://code.google.com/p/flyway-test-extensions/source/browse/flyway-test-sample-dbunit/src/test/java/com/googlecode/flyway/test/sample/spring3/Spring3DBunitTest.java Spring3DBUnitTest.java].
+
+=== Basic Setup ===
+<code language="java">
+@RunWith(SpringJUnit4ClassRunner.class)
+@ContextConfiguration(locations = {
+   "/context/simple_applicationContext.xml" 
+})
+@TestExecutionListeners({   
+          DependencyInjectionTestExecutionListener.class,
+          FlywayDBUnitTestExecutionListener.class })
+</code>
+
+ * For this setup we use the spring runner fpr JUnit.
+ * The ContextConfiguration specifies which spring xml files should be loaded.<br>If you need more than one configuration file specify as seperate files in the location list.<br>The files normally will be searched in your classpath.
+ * In the test execution listeners section we specify the __flyway-dbunit-test__ extentsion *FlywayDBUnitTestExecutionListener*. These garantees that the both annotations [DBUnitSupport] and FlywayTest will invoke in the correct order.
+
+=== Database Setup per Class ===
+
+If you need a database setup before you start any test you can use the annotation a class level.
+{{{
+@FlywayTest
+@DBUnitSupport(loadFilesForRun = { "INSERT", "/dbunit3/dbunit.cus1.xml" })
+public class Spring3DBUnitTest 
+}}}
+
+The database will be reseted afterwards the dbunit support will inserted all insert rows form the file `dbunit/dbunit.cus1.xml`. The test of the class will start after all test setups are done.
+
+=== Database Setup per Method ===
+
+If you need a database setup before you specific test method, you can use the annotation at method level.
+
+{{{
+   @Test
+   @FlywayTest
+   @DBUnitSupport(loadFilesForRun = { "INSERT", "/dbunit3/dbunit.cus1.xml" })
+   public void dummyTestMethodLoad() 
+}}}  
+
+Now the database will be reseted and filled with the specific dbunit insert rows before the test method will be executed.
+
+=== Store Data after Test run ===
+
+If you need for additional test a stored version of test result after a test run you can use following specific usage of the annotation. This ispossbile on class and method level.
+
+{{{
+   @DBUnitSupport(saveTableAfterRun = { "CUSTOMER", "select * from CUSTOMER" }, 
+       saveFileAfterRun = "target/dbunitresult/customer1.xml")
+}}}
+
+This will store the result of the CUSTOMER table that will be retieved with the specific SQL statement into the file `target/dbunitresult/customer1.xml`.
+== Sample Appication Context ==
+
+The default sample application context you will find it here [http://code.google.com/p/flyway-test-extensions/source/browse/flyway-spring-test/src/main/resources/context/simple_applicationContext.xml simple_applicationContext.xml]
+
+If you need some otehr features you can set up a own application context and used it inside the test class set up.
+
+The importent here is that you must configure a database connection and the flyway setup.
+
+=== Changing default Database Connection Factory ===
+
+How to change the default database connection factory see [DatabaseConnectionFactory]
