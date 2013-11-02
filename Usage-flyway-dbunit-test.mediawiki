@@ -32,8 +32,9 @@ If you are use a different database use the database specific jdbc driver and jd
     <profile>
         <id>h2-test</id>
         <build>
-        <plugins><plugin>
-	    <groupId>org.apache.maven.plugins</groupId>
+        <plugins>
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
 	    <artifactId>maven-surefire-plugin</artifactId>
 	    <configuration>
 	        <systemPropertyVariables>
@@ -73,13 +74,11 @@ For the test implementation it is important to setup spring test execution. A im
 
 === Basic Setup ===
 
-    <code language="java">
     @RunWith(SpringJUnit4ClassRunner.class)
     @ContextConfiguration(locations = {"/context/simple_applicationContext.xml" })
     @TestExecutionListeners({   
           DependencyInjectionTestExecutionListener.class,
           FlywayDBUnitTestExecutionListener.class })
-    </code>
 
 * For this setup we use the spring runner fpr JUnit.
 * The ContextConfiguration specifies which spring xml files should be loaded.<br>If you need more than one configuration file specify as seperate files in the location list.<br>The files normally will be searched in your classpath.
@@ -111,7 +110,7 @@ Now the database will be reseted and filled with the specific dbunit insert rows
 
 If you need for additional test a stored version of test result after a test run you can use following specific usage of the annotation. This ispossbile on class and method level.
 
-   @DBUnitSupport(saveTableAfterRun = { "CUSTOMER", "select * from CUSTOMER" }, 
+    @DBUnitSupport(saveTableAfterRun = { "CUSTOMER", "select * from CUSTOMER" }, 
        saveFileAfterRun = "target/dbunitresult/customer1.xml")
 
 This will store the result of the CUSTOMER table that will be retieved with the specific SQL statement into the file `target/dbunitresult/customer1.xml`.
