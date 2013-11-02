@@ -19,26 +19,23 @@ For your project under test we must extent you Maven pom.xml file.
 First step we include the dependency to <i>flyway-dbunit-test</i>. 
 The project will bring a set of dependencies so you additional only need dependency to junit and your database driver.
 
-{{{
-#!xml
-<dependency>
-   <groupId>com.googlecode.flyway-test-extensions</groupId>
-   <artifactId>flyway-dbunit-test</artifactId>
-   <version>2.2.1</version>
-   <scope>test</scope>
-</dependency>
-}}} 
+    <dependency>
+       <groupId>com.googlecode.flyway-test-extensions</groupId>
+       <artifactId>flyway-dbunit-test</artifactId>
+       <version>2.2.1</version>
+       <scope>test</scope>
+    </dependency>
 
 Second show a example Maven profile to run test again database H2.
 If you are use a different database use the database specific jdbc driver and jdbc URL. 
-{{{
-<profile>
-   <id>h2-test</id>
-   <build>
-      <plugins><plugin>
-	<groupId>org.apache.maven.plugins</groupId>
-	<artifactId>maven-surefire-plugin</artifactId>
-	<configuration>
+
+    <profile>
+        <id>h2-test</id>
+        <build>
+        <plugins><plugin>
+	    <groupId>org.apache.maven.plugins</groupId>
+	    <artifactId>maven-surefire-plugin</artifactId>
+	    <configuration>
 	   <systemPropertyVariables>
 	      <jdbc.driver>org.h2.Driver</jdbc.driver>
 	    <jdbc.url>jdbc:h2:nio:${project.build.directory}/db/flywaytest.db</jdbc.url>
@@ -61,11 +58,11 @@ If you are use a different database use the database specific jdbc driver and jd
 The used system properties will be used from the [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/simple_applicationContext.xml simple_applicationContext.xml] file of `flyway-spring-test`.
 
 Used system properties:
- * jdbc.driver - name of the database jdbc driver
- * jdbc.url - connection url for the database (without username and password)</br> here we use a H2 file dabasse with NIO and the database file will be created `inside target/db` directory
- * jdbc.username - login user name for the database
- * jdbc.password - login password for the database
- * flyway.locations - basic directories for the SQL installation and migration SQL statements. 
+* jdbc.driver - name of the database jdbc driver
+* jdbc.url - connection url for the database (without username and password)</br> here we use a H2 file dabasse with NIO and the database file will be created `inside target/db` directory
+* jdbc.username - login user name for the database
+* jdbc.password - login password for the database
+* flyway.locations - basic directories for the SQL installation and migration SQL statements. 
 
 To execute any test with H2 database call 
 
@@ -137,4 +134,4 @@ The importent here is that you must configure a database connection and the flyw
 
 === Changing default Database Connection Factory ===
 
-How to change the default database connection factory see [[Interface-DatabaseConnectionFactory] DatabaseConnectionFactory]
+How to change the default database connection factory see [[Interface-DatabaseConnectionFactory]]
