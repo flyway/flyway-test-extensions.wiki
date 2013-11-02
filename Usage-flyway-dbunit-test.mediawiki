@@ -68,7 +68,6 @@ To execute any test with H2 database call
 
      
      mvn test -P h2-test
-     
 
 == Test Implementation ==
 
