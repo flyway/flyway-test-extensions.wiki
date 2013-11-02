@@ -65,54 +65,60 @@ Used system properties:
 
 To execute any test with H2 database call 
 
-   mvn test -P h2-test
+    
+    mvn test -P h2-test
+    
  
-== Test Implementation ==
+## Test Implementation 
 
 For the test implementation it is important to setup spring test execution. A implementation example you will find here [SpringSpringDifferentContextJUnitTest.java](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring3/src/test/java/com/googlecode/flyway/test/sample/spring3/SpringDifferentContextJUnitTest.java)  as extension of [Spring3JUnitTest.java](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring3/src/test/java/com/googlecode/flyway/test/sample/spring3/Spring3JUnitTest.java).
 
-=== Basic Setup ===
+### Basic Setup
 
     @RunWith(SpringJUnit4ClassRunner.class)
     @ContextConfiguration(locationsForMirgation = {"/context/flywayContainerContext.xml" })
     @TestExecutionListeners({DependencyInjectionTestExecutionListener.class,
                              FlywayTestExecutionListener.class })
 
+
  * For this setup we use the spring runner fpr JUnit.
  * The ContextConfiguration specifies which spring xml files should be loaded.<br>If you need more than one configuration file specify as seperate files in the location list.<br>The files normally will be searched in your classpath.
  * In the test execution listeners section we specify the __flyway-spring-test__ extentsion *!FlywayTestExecutionListener*.
 
-=== Database Setup per Class ===
+### Database Setup per Class 
 
 If you need a database setup before you start any test you can use the annotation a class level.
 
+    
     @FlywayTest
     public class Spring3JUnitTest 
+    
 
 The database will be reseted before any test should started.
 
-=== Database Setup per Method ===
+### Database Setup per Method 
 
 If you need a database setup before you specific test method, you can use the annotation at method level.
 
-   @Test
-   @FlywayTest
-   public void dummyTestMethodLoad() 
+    
+    @Test
+    @FlywayTest
+    public void dummyTestMethodLoad() 
 
 Now the database will be reseted before the test method will be executed.
 
 A special version of this invocation is to extent the base directory with a list, so you can insert specific test SQL statements.
 
-   @Test
-   @FlywayTest(locations= { "loadmsql" })
-   public void loadMultibleSQLs() 
+    @Test
+    @FlywayTest(locations= { "loadmsql" })
+    public void loadMultibleSQLs() 
 
 With this setup the annotation will do two migration steps.
- # clean database
- # init database
- # extend the default directory `sampletest3` with directory `loadmsql` and execute all migrations
+ * clean database
+ * init database
+ * extend the default directory `sampletest3` with directory `loadmsql` and execute all migrations
 
-== Sample Appication Context ==
+## Sample Appication Context
 
 The default sample application context you will find it here [simple_applicationContext.xml](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/simple_applicationContext.xml) This context are deprecated. Following application context should be used instead [flywayContainerContext.xml](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/flywayContainerContext.xml)  
 
