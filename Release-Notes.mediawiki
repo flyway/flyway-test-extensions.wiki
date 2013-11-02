@@ -1,6 +1,6 @@
-* Unreleased Version *
+= Unreleased Version = 
 
-* Flyway-Test-Extensions 2.2.1 (2013-09.12) 
+= Flyway-Test-Extensions 2.2.1 (2013-09.12) = 
 
 * Changes 
  * issue 16 avoid leaking database connection in DbUnit part. (Thanks Avaz) 
