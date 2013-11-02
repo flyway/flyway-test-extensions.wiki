@@ -137,4 +137,4 @@ The importent here is that you must configure a database connection and the flyw
 
 === Changing default Database Connection Factory ===
 
-How to change the default database connection factory see [DatabaseConnectionFactory]
+How to change the default database connection factory see [[Interface-DatabaseConnectionFactory]]
