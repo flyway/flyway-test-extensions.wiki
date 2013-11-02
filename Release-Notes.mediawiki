@@ -9,7 +9,7 @@
 == Flyway-Test-Extensions 2.2 (2013-07-19) == 
 
 * Incompatible Changes 
-** See original incompatible changes from [Flyway Release Notes](http://flywaydb.org/documentation/releaseNotes.html)  
+** See original incompatible changes from [http://flywaydb.org/documentation/releaseNotes.html Flyway Release Notes]()  
 ** First database script must start with a different version than 1.0. see Flyway changes.
 ** The deprecated {{{flyway.baseDir}}} property has been removed.
 
@@ -17,7 +17,7 @@
 ** Use flyway dependency 2.2.
 ** issue 13 entries of flyway.properties will be laoded as last inside the property resolver 
 ** issue 14 all variables from flyway.properties will be loaded correct into flyway. It can only be solved with flywayContainerContext.xml or flywayPropertiesContext.xml
-** issue 15 support a set off single application context that can be used in project setup. see also [provided application context](Provided-Spring-Application-Context).
+** issue 15 support a set off single application context that can be used in project setup. see also [./Provided-Spring-Application-Context provided application context]().
 
 == Flyway-Test-Extensions 2.0.3 (2013-01-12) ==
 
@@ -45,5 +45,5 @@
 == Flyway-Test-Extensions 1.5 (2012-01-29) ==
 
 Initiale release with support for annotations
-* [FlywayTest](./Usage-of-Annortation-FlywayTest)
-* [DBUnitSupport](./Usage-of-Annotation-DBUnitSupport)
+* [./Usage-of-Annortation-FlywayTest FlywayTest]()
+* [./Usage-of-Annotation-DBUnitSupport DBUnitSupport]()
