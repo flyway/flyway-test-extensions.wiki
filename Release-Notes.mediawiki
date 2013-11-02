@@ -45,5 +45,5 @@
 == Flyway-Test-Extensions 1.5 (2012-01-29) ==
 
 Initiale release with support for annotations
-* [https://github.com/flyway/flyway-test-extensions/wiki/Usage-of-Annortation-FlywayTest FlywayTest]
+* [https://github.com/flyway/flyway-test-extensions/wiki/Usage-of-Annotation-FlywayTest FlywayTest]
 * [https://github.com/flyway/flyway-test-extensions/wiki/Usage-of-Annotation-DBUnitSupport DBUnitSupport]
