@@ -17,14 +17,13 @@ For your project under test we must extent your Maven pom.xml file.
 First step we include the dependency to *flyway-spring-test*. 
 The project will bring a set of dependencies so you additional only need dependency to junit and your database driver.
 
-{{{
-<dependency>
-   <groupId>com.googlecode.flyway-test-extensions</groupId>
-   <artifactId>flyway-spring-test</artifactId>
-   <version>2.2.1</version>
-   <scope>test</scope>
-</dependency>
-}}} 
+
+    <dependency>
+       <groupId>com.googlecode.flyway-test-extensions</groupId>
+       <artifactId>flyway-spring-test</artifactId>
+       <version>2.2.1</version>
+       <scope>test</scope> 
+    </dependency>
 
 Second show a example Maven profile to run test again database H2.
 If you are use a different database use the database specific jdbc driver and jdbc URL. 
