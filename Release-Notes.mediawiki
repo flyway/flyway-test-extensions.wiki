@@ -9,7 +9,7 @@
 == Flyway-Test-Extensions 2.2 (2013-07-19) == 
 
 * Incompatible Changes 
-** See original incompatible changes from [http://flywaydb.org/documentation/releaseNotes.html Flyway Release Notes]()  
+** See original incompatible changes from [http://flywaydb.org/documentation/releaseNotes.html Flyway Release Notes]  
 ** First database script must start with a different version than 1.0. see Flyway changes.
 ** The deprecated {{{flyway.baseDir}}} property has been removed.
 
@@ -45,5 +45,5 @@
 == Flyway-Test-Extensions 1.5 (2012-01-29) ==
 
 Initiale release with support for annotations
-* [./Usage-of-Annortation-FlywayTest FlywayTest]()
-* [./Usage-of-Annotation-DBUnitSupport DBUnitSupport]()
+* [./Usage-of-Annortation-FlywayTest FlywayTest]
+* [./Usage-of-Annotation-DBUnitSupport DBUnitSupport]
