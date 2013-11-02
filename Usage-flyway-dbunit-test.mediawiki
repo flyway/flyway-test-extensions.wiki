@@ -10,7 +10,7 @@ Inside the maven setup example you will configure the database connection and a 
 
 = Step by Step Integration =
 
-A complete project that use <i>flyway-dbunit-test</i> you will find https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-dbunit flyway-test-sample-dbunit].
+A complete project that use <i>flyway-dbunit-test</i> you will find [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-dbunit flyway-test-sample-dbunit].
 
 == Maven Setup == 
 
@@ -67,6 +67,7 @@ Used system properties:
  * flyway.locations - basic directories for the SQL installation and migration SQL statements. 
 
 To execute any test with H2 database call 
+
 {{{
   mvn test -P h2-test
 }}}
@@ -93,6 +94,7 @@ For the test implementation it is important to setup spring test execution. A im
 === Database Setup per Class ===
 
 If you need a database setup before you start any test you can use the annotation a class level.
+
 {{{
 @FlywayTest
 @DBUnitSupport(loadFilesForRun = { "INSERT", "/dbunit3/dbunit.cus1.xml" })
