@@ -1,7 +1,6 @@
-
 = Introduction =
 
-*flyway-dbunit-test* add a test annotation support *DBUnitSupport* that can used together with annotation *FlywayTest*.<br>
+<b>flyway-dbunit-test</b> add a test annotation support <b>DBUnitSupport</b> that can used together with annotation [https://github.com/flyway/flyway-test-extensions/wiki/Usage-of-Annotation-FlywayTest FlywayTest].<br>
 The new annotation can be used on class and method level.
 
 This annotation will be part of the project until DBunit will support a own annotation. The annotation only support a subset of the feature of DBUnit.
