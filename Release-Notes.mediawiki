@@ -3,8 +3,8 @@
 == Flyway-Test-Extensions 2.2.1 (2013-09.12) == 
 
 * Changes 
- * issue 16 avoid leaking database connection in DbUnit part. (Thanks Avaz) 
- * issue 18: change depenedency to new Flyway version 2.2.1
+** issue 16 avoid leaking database connection in DbUnit part. (Thanks Avaz) 
+** issue 18: change depenedency to new Flyway version 2.2.1
 
 == Flyway-Test-Extensions 2.2 (2013-07-19) == 
 
