@@ -5,7 +5,7 @@ The new annotation can be used on class and method level.
 
 This annotation will be part of the project until DBunit will support a own annotation. The annotation only support a subset of the feature of DBUnit.
 
-The annotation can only be used if you are using [http://static.springsource.org/spring/docs/3.0.x/spring-framework-reference/html/testing.html spring-test]. For a easier startup _flyway-test-extension_ deliver a simple aplication context ready to use.<br>
+The annotation can only be used if you are using [http://static.springsource.org/spring/docs/3.0.x/spring-framework-reference/html/testing.html spring-test]. For a easier startup __flyway-test-extension__ deliver a simple aplication context ready to use.<br>
 Inside the maven setup example you will configure the database connection and a basic directory for flyway SQL scripts.
 
 = Step by Step Integration =
