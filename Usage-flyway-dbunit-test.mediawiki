@@ -66,8 +66,10 @@ Used system properties:
 
 To execute any test with H2 database call 
 
-    mvn test -P h2-test
- 
+     
+     mvn test -P h2-test
+     
+
 == Test Implementation ==
 
 For the test implementation it is important to setup spring test execution. A implementation example you will find here [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-dbunit/src/test/java/com/googlecode/flyway/test/sample/spring3/Spring3DBunitTest.java Spring3DBUnitTest.java].
@@ -76,9 +78,7 @@ For the test implementation it is important to setup spring test execution. A im
 
     @RunWith(SpringJUnit4ClassRunner.class)
     @ContextConfiguration(locations = {"/context/simple_applicationContext.xml" })
-    @TestExecutionListeners({   
-          DependencyInjectionTestExecutionListener.class,
-          FlywayDBUnitTestExecutionListener.class })
+    @TestExecutionListeners({DependencyInjectionTestExecutionListener.class,FlywayDBUnitTestExecutionListener.class })
 
 * For this setup we use the spring runner fpr JUnit.
 * The ContextConfiguration specifies which spring xml files should be loaded.<br>If you need more than one configuration file specify as seperate files in the location list.<br>The files normally will be searched in your classpath.
