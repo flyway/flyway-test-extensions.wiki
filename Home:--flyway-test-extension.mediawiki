@@ -3,7 +3,7 @@
 For feature of Flyway see [http://flywaydb.org/ Flyway Db Org Page] http://wiki.flyway.googlecode.com/hg/img/flyway-logo-small.png
 
 = Version 2.2.1 Released =
-2013-09-12 flyway-test-extensions version 2.2.1 released.
+<b>2013-09-12</b> flyway-test-extensions version <b>2.2.1</b> released.
 
 Version number 2.2.1 are used to show the dependency to Flyway version 2.2.1.
 
