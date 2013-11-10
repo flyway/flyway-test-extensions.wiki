@@ -47,7 +47,7 @@ For a detail usage description see the [https://github.com/flyway/flyway-test-ex
     @TestExecutionListeners({DependencyInjectionTestExecutionListener.class, FlywayTestExecutionListener.class })
 
    
-* add the @[FlywayTest] annotation on each class or method were you need a clean database
+* add the @[https://github.com/flyway/flyway-test-extensions/wiki/Usage-of-Annotation-FlywayTest FlywayTest] annotation on each class or method were you need a clean database
 
     @FlywayTest
     public class Spring3JUnitTest 
@@ -62,4 +62,4 @@ For a detail usage description see the [https://github.com/flyway/flyway-test-ex
 * The project depends on Spring version 3.1
 ** All features works with Spring version 3.x
 ** It works also with Spring version 2.5.6, but you can not use all features. A example project show how to use it with Spring 2.5.6
-** At the moment the code is tested with database H2 and Oracle.<br>Only the DBunit part contains database specific code. 
+* At the moment the code is tested with database H2 and Oracle.<br>Only the DBunit part contains database specific code. 
