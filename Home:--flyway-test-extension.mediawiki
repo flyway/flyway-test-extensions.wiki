@@ -1,6 +1,6 @@
 =Test extensions for the Flyway project=
 
-For feature of Flyway see [http://flywaydb.org/ Flyway Db Org Page] http://wiki.flyway.googlecode.com/hg/img/flyway-logo-small.png
+For feature of Flyway see [http://flywaydb.org/ Flyway Db Org Page] 
 
 = Version 2.2.1 Released =
 <b>2013-09-12</b> flyway-test-extensions version <b>2.2.1</b> released.
