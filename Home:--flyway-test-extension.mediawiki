@@ -7,7 +7,7 @@ For feature of Flyway see [http://flywaydb.org/ Flyway Db Org Page] http://wiki.
 
 Version number 2.2.1 are used to show the dependency to Flyway version 2.2.1.
 
-See also [./Release-Notes Release_Note Release Notes]
+See also [[./Release-Notes Release_Note Release Notes]]
 
 Central maven repository under http://search.maven.org/#search|ga|1|flyway-test-extensions contains all projects jar.
 
