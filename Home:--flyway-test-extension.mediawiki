@@ -7,7 +7,7 @@ For feature of Flyway see [http://flywaydb.org/ Flyway Db Org Page] http://wiki.
 
 Version number 2.2.1 are used to show the dependency to Flyway version 2.2.1.
 
-See also [https://github.com/flyway/flyway-test-extensions/wiki//Release-Notes Release_Note Release Notes]
+See also [https://github.com/flyway/flyway-test-extensions/wiki/Release-Notes Release Notes]
 
 Central maven repository under http://search.maven.org/#search|ga|1|flyway-test-extensions contains all projects jar.
 
@@ -29,7 +29,7 @@ This extension give the possibility to reset and/or fill the database with defin
 ==How to use it==
 The flyway test extension are available at [http://repo1.maven.org/maven2/com/googlecode/flyway-test-extensions Maven Central].
 
-For a detail usage description see the UsageFlywaySpringTest usage page.
+For a detail usage description see the [https://github.com/flyway/flyway-test-extensions/wiki/Usage-flyway-spring-test UsageFlywaySpringTest] usage page.
 
 * add dependency to flyway-spring-test to your Mavan pom file
 
