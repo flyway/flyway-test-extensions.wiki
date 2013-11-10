@@ -7,7 +7,7 @@ For feature of Flyway see [http://flywaydb.org/ Flyway Db Org Page] http://wiki.
 
 Version number 2.2.1 are used to show the dependency to Flyway version 2.2.1.
 
-See also [[./Release-Notes Release_Note Release Notes]]
+See also [https://github.com/flyway/flyway-test-extensions/wiki//Release-Notes Release_Note Release Notes]
 
 Central maven repository under http://search.maven.org/#search|ga|1|flyway-test-extensions contains all projects jar.
 
@@ -22,9 +22,9 @@ This extension give the possibility to reset and/or fill the database with defin
 ** each test class (once per test case)
 ** each test method  
 * Samples projects to use annotation inside a unit testing environment
-** Spring 3.x sample (see [UsageFlywaySpringTest])
+** Spring 3.x sample (see [https://github.com/flyway/flyway-test-extensions/wiki/Usage-flyway-spring-test UsageFlywaySpringTest])
 ** Spring 2.5.6 (see [UsageFlywaySpringTest256])
-* Additional project supports a DBUnit annotation use together with FlywayTest [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-dbunit-test/src/main/java/com/googlecode/flyway/test/dbunit/DBUnitSupport.java DBUnitSupport]. A usage example you will find at [./Usage-of-Annotation-DBUnitSupport UsageFlywayDBUnitTest].
+* Additional project supports a DBUnit annotation use together with FlywayTest [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-dbunit-test/src/main/java/com/googlecode/flyway/test/dbunit/DBUnitSupport.java DBUnitSupport]. A usage example you will find at [https://github.com/flyway/flyway-test-extensions/wiki//Usage-of-Annotation-DBUnitSupport UsageFlywayDBUnitTest].
 
 ==How to use it==
 The flyway test extension are available at [http://repo1.maven.org/maven2/com/googlecode/flyway-test-extensions Maven Central].
