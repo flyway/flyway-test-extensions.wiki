@@ -23,7 +23,7 @@ This extension give the possibility to reset and/or fill the database with defin
 ** each test method  
 * Samples projects to use annotation inside a unit testing environment
 ** Spring 3.x sample (see [https://github.com/flyway/flyway-test-extensions/wiki/Usage-flyway-spring-test UsageFlywaySpringTest])
-** Spring 2.5.6 (see [UsageFlywaySpringTest256])
+** Spring 2.5.6 (see [http://code.google.com/p/flyway-test-extensions/wiki/UsageFlywaySpringTest256 UsageFlywaySpringTest256])
 * Additional project supports a DBUnit annotation use together with FlywayTest [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-dbunit-test/src/main/java/com/googlecode/flyway/test/dbunit/DBUnitSupport.java DBUnitSupport]. A usage example you will find at [https://github.com/flyway/flyway-test-extensions/wiki//Usage-of-Annotation-DBUnitSupport UsageFlywayDBUnitTest].
 
 ==How to use it==
