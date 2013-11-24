@@ -4,7 +4,7 @@ For feature of Flyway see [http://flywaydb.org/ Flyway Db Org Page]
 
 = Version 2.2.1 Released =
 
-[[https://github.com/flyway/flyway-test-extensions/blob/master/image/logo-flyway-test-extensions.png|logo]] <b>2013-09-12</b> flyway-test-extensions version <b>2.2.1</b> released.
+[https://github.com/flyway/flyway-test-extensions/blob/master/image/logo-flyway-test-extensions.png|logo]  <b>2013-09-12</b> flyway-test-extensions version <b>2.2.1</b> released.
 
 Version number 2.2.1 are used to show the dependency to Flyway version 2.2.1.
 
