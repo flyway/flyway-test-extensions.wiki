@@ -1,4 +1,5 @@
-=Test extensions for the Flyway project= [[https:  github.com flyway flyway test extensions raw master image logo flyway test extensions.png]] 
+=Test extensions for the Flyway project= 
+[[https:  github.com flyway flyway test extensions raw master image logo flyway test extensions.png]] 
 
 For feature of Flyway see [http://flywaydb.org/ Flyway Db Org Page] 
 
