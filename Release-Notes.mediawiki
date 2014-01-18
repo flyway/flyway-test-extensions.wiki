@@ -1,5 +1,12 @@
 == Unreleased Version == 
 
+== Flyway-Test-Extensions 2.3 (2014-01.18) == 
+
+* Changes 
+** Move to git hub
+** change flyway dependency to 2.3
+** change dbunit dependency to 2.4.9
+
 == Flyway-Test-Extensions 2.2.1 (2013-09.12) == 
 
 * Changes 
