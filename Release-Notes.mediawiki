@@ -1,7 +1,7 @@
 == Unreleased Version == 
 
 * Prepare 2.3.0.1
-** Support for Spring 4
+** Support for Spring 4 (from Anders Jacobsson)
 
 == Flyway-Test-Extensions 2.3 (2014-01.18) == 
 
