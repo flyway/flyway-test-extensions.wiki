@@ -2,6 +2,12 @@
 
 * Prepare 2.3.0.1
 ** Support for Spring 4 (from Anders Jacobsson)
+** New maven modules (and samples)
+*** flyway-spring3-test
+*** flyway-dbunit-spring3-test
+*** flyway-dbunit-spring4-test
+** change junit version to 4.11
+** remove Google Code Maven Upload Plugin
 
 == Flyway-Test-Extensions 2.3 (2014-01.18) == 
 
