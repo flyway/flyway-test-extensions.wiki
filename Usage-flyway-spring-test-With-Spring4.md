@@ -8,7 +8,7 @@ Inside the maven setup example you will configure the database connection and a 
 
 ##Step by Step Integration
 
-A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring3).
+A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring4](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring4).
 
 ##Maven Setup
 ---------------
