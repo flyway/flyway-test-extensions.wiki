@@ -1,6 +1,8 @@
 == Unreleased Version == 
 
-* Prepare 2.3.0.1
+== Flyway-Test-Extensions 2.3.0.1 (2014-03.14) == 
+
+* Changes
 ** Support for Spring 4 (from Anders Jacobsson)
 ** New maven modules (and samples)
 *** flyway-spring3-test
