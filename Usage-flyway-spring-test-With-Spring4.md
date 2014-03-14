@@ -1,21 +1,21 @@
 ##Introduction
 
-**flyway-spring4-test** add a test annotation support **FlywayTest** you can use your Flyway installation scripts inside of unit tests to setup the database as you need.<br>
+**flyway-spring4-test** add a test annotation support **FlywayTest** you can use your Flyway installation scripts inside of unit tests to setup the database as you need.<br/>
 The annotation can be used on class and method level.
 
-The annotation can only be used if you are using [spring-test](http://static.springsource.org/spring/docs/4.0.x/spring-framework-reference/html/testing.html). For a easier startup _flyway-test-extension_ deliver a simple aplication context ready to use.<br>
+The annotation can only be used if you are using [spring-test](http://static.springsource.org/spring/docs/4.0.x/spring-framework-reference/html/testing.html). For a easier startup _flyway-test-extension_ deliver a simple application context ready to use.<br/>
 Inside the maven setup example you will configure the database connection and a basic directory for flyway SQL scripts. All provided application context can be found [here](Provided-Spring-Application-Context).
 
 ##Step by Step Integration
 
-A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring4](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring4).
+A complete project that use __flyway-spring4-test__ you will find [flyway-test-sample-spring4](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring4).
 
 ##Maven Setup
 ---------------
 For your project under test we must extent your Maven pom.xml file. 
 
-First step we include the dependency to *flyway-spring-test*. 
-The project will bring a set of dependencies so you additional only need dependency to junit and your database driver.
+First step we include the dependency to *flyway-spring4-test*. 
+The project will bring a set of dependencies so you additional only need dependency to JUnit and your database driver.
 
     <dependency>
        <groupId>com.googlecode.flyway-test-extensions</groupId>
@@ -82,7 +82,7 @@ For the test implementation it is important to setup spring test execution. A im
 
 
  * For this setup we use the spring runner fpr JUnit.
- * The ContextConfiguration specifies which spring xml files should be loaded.<br>If you need more than one configuration file specify as seperate files in the location list.<br>The files normally will be searched in your classpath.
+ * The ContextConfiguration specifies which spring xml files should be loaded.<br/>If you need more than one configuration file specify as seperate files in the location list.<br>The files normally will be searched in your classpath.
  * In the test execution listeners section we specify the __flyway-spring-test__ extentsion *!FlywayTestExecutionListener*.
 
 ### Database Setup per Class 
