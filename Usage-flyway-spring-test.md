@@ -24,7 +24,7 @@ The project will bring a set of dependencies so you additional only need depende
     <dependency>
        <groupId>com.googlecode.flyway-test-extensions</groupId>
        <artifactId>flyway-spring-test</artifactId>
-       <version>2.2.1</version>
+       <version>2.3.0.1</version>
        <scope>test</scope> 
     </dependency>
 
