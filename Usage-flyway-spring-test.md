@@ -6,6 +6,10 @@ The annotation can be used on class and method level.
 The annotation can only be used if you are using [spring-test](http://static.springsource.org/spring/docs/3.0.x/spring-framework-reference/html/testing.html). For a easier startup _flyway-test-extension_ deliver a simple aplication context ready to use.<br>
 Inside the maven setup example you will configure the database connection and a basic directory for flyway SQL scripts. All provided application context can be found [here](Provided-Spring-Application-Context).
 
+**Attention:** <br/>
+flyway-spring-test is currently based on Spring 3. If Spring 4 support is needed use flyway-spring4-test dependency instead. <br/>
+In future release (beginning with version 3) flyway-spring-test will based on Spring 4.
+
 ##Step by Step Integration
 
 A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring3).
