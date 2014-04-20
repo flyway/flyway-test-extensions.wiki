@@ -8,6 +8,10 @@ This annotation will be part of the project until DBunit will support a own anno
 The annotation can only be used if you are using [http://static.springsource.org/spring/docs/3.0.x/spring-framework-reference/html/testing.html spring-test]. For a easier startup <i>flyway-test-extension</i> deliver a simple aplication context ready to use.<br>
 Inside the maven setup example you will configure the database connection and a basic directory for flyway SQL scripts.
 
+**Attention**<br/>
+flyway-dbunit-test has currently Spring 3 dependency. If Spring 4 dependency needed use flyway-dbunit-spring4-test instead.
+
+
 = Step by Step Integration =
 
 A complete project that use <i>flyway-dbunit-test</i> you will find [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-dbunit flyway-test-sample-dbunit].
