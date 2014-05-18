@@ -4,6 +4,9 @@
 
 * Changes 
 ** Support for new flyway package structure <code>org.flywaydb</code>
+** Use new Flyway version 3.0
+** change flyway-test-extensions maven groupId to org.flywaydb.flyway-test-extensions
+** change internal package structure to org.flywaydb.test 
 
 == Flyway-Test-Extensions 2.3.0.1 (2014-03.14) == 
 
