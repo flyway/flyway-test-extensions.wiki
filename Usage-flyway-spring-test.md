@@ -1,18 +1,19 @@
+PREPARE for 3.0
+
 ##Introduction
 
 **flyway-spring-test** add a test annotation support **FlywayTest** you can use your Flyway installation scripts inside of unit tests to setup the database as you need.<br>
 The annotation can be used on class and method level.
 
-The annotation can only be used if you are using [spring-test](http://static.springsource.org/spring/docs/3.0.x/spring-framework-reference/html/testing.html). For a easier startup _flyway-test-extension_ deliver a simple aplication context ready to use.<br>
+The annotation can only be used if you are using [spring-test](http://static.springsource.org/spring/docs/4.0.x/spring-framework-reference/html/testing.html). For a easier startup _flyway-test-extension_ deliver a simple application context ready to use.<br>
 Inside the maven setup example you will configure the database connection and a basic directory for flyway SQL scripts. All provided application context can be found [here](Provided-Spring-Application-Context).
 
 **Attention:** <br/>
-flyway-spring-test is currently based on Spring 3. If Spring 4 support is needed use flyway-spring4-test dependency instead. <br/>
-In future release (beginning with version 3) flyway-spring-test will based on Spring 4.
+flyway-spring-test is currently based on Spring 4. If Spring 3 support is needed use flyway-spring3-test dependency instead. <br/>
 
 ##Step by Step Integration
 
-A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring3).
+A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring3) or [flyway-test-sample-spring4] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring4).
 
 ##Maven Setup
 ---------------
@@ -24,7 +25,7 @@ The project will bring a set of dependencies so you additional only need depende
     <dependency>
        <groupId>com.googlecode.flyway-test-extensions</groupId>
        <artifactId>flyway-spring-test</artifactId>
-       <version>2.3.0.1</version>
+       <version>3.0</version>
        <scope>test</scope> 
     </dependency>
 
@@ -62,7 +63,7 @@ The used system properties will be used from the [flywayContainerContext.xml](ht
 
 Used system properties:
  * flyway.driver - name of the database jdbc driver
- * flyway.url - connection url for the database (without username and password)</br> here we use a H2 file dabasse with NIO and the database file will be created `inside target/db` directory
+ * flyway.url - connection url for the database (without username and password)</br> here we use a H2 file database with NIO and the database file will be created `inside target/db` directory
  * flyway.user - login user name for the database
  * flyway.password - login password for the database
  * flyway.locations - basic directory for the SQL installation and migration SQL statements. 
@@ -75,7 +76,7 @@ To execute any test with H2 database call
  
 ## Test Implementation 
 
-For the test implementation it is important to setup spring test execution. A implementation example you will find here [SpringSpringDifferentContextJUnitTest.java](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring3/src/test/java/com/googlecode/flyway/test/sample/spring3/SpringDifferentContextJUnitTest.java)  as extension of [Spring3JUnitTest.java](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring3/src/test/java/com/googlecode/flyway/test/sample/spring3/Spring3JUnitTest.java).
+For the test implementation it is important to setup spring test execution. A implementation example you will find here [SpringSpringDifferentContextJUnitTest.java](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring4/src/test/java/org/flywaydb/test/sample/spring3/SpringDifferentContextJUnitTest.java)  as extension of [Spring4JUnitTest.java](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring4/src/test/java/org/flywaydb/flyway/test/sample/spring4/Spring4JUnitTest.java).
 
 ### Basic Setup
 
@@ -86,7 +87,7 @@ For the test implementation it is important to setup spring test execution. A im
 
 
  * For this setup we use the spring runner fpr JUnit.
- * The ContextConfiguration specifies which spring xml files should be loaded.<br>If you need more than one configuration file specify as seperate files in the location list.<br>The files normally will be searched in your classpath.
+ * The ContextConfiguration specifies which spring xml files should be loaded.<br>If you need more than one configuration file specify as separate files in the location list.<br>The files normally will be searched in your classpath.
  * In the test execution listeners section we specify the __flyway-spring-test__ extentsion *!FlywayTestExecutionListener*.
 
 ### Database Setup per Class 
