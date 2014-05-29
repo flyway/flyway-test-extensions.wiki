@@ -8,6 +8,7 @@
 ** change flyway-test-extensions maven groupId to org.flywaydb.flyway-test-extensions
 ** change internal package structure to org.flywaydb.test for annotations
 ** change java compiler to source and target level 1.7
+** change coding samples to use 1.7 features
 ** restructure directory and package structure for samples
 *** insert new parent pom only for samples
 *** one module for dbunit samples
