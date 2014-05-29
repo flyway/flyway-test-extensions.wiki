@@ -6,7 +6,14 @@
 ** Support for new flyway package structure <code>org.flywaydb</code>
 ** Use new Flyway version 3.0
 ** change flyway-test-extensions maven groupId to org.flywaydb.flyway-test-extensions
-** change internal package structure to org.flywaydb.test 
+** change internal package structure to org.flywaydb.test for annotations
+** restructure directory and package structure for samples
+*** insert new parent pom only for samples
+*** one module for dbunit samples
+*** one module for spring samples
+** Using new Spring versions
+*** 4.0.5
+*** 3.2.9
 
 == Flyway-Test-Extensions 2.3.0.1 (2014-03.14) == 
 
