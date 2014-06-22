@@ -9,12 +9,12 @@ The annotation can only be used if you are using [http://static.springsource.org
 Inside the maven setup example you will configure the database connection and a basic directory for flyway SQL scripts.
 
 <b>Attention</b><br/>
-flyway-dbunit-test has currently Spring 3 dependency. If Spring 4 dependency needed use flyway-dbunit-spring4-test instead.
+flyway-dbunit-test has currently Spring 4 dependency. If Spring 3 dependency needed use flyway-dbunit-spring3-test instead.
 
 
 = Step by Step Integration =
 
-A complete project that use <i>flyway-dbunit-test</i> you will find [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-dbunit flyway-test-sample-dbunit].
+A complete project that use <i>flyway-dbunit-test</i> you will find [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-samples-dbunit/flyway-test-sample-dbunit flyway-test-sample-dbunit].
 
 == Maven Setup == 
 
@@ -24,9 +24,9 @@ First step we include the dependency to <i>flyway-dbunit-test</i>.
 The project will bring a set of dependencies so you additional only need dependency to junit and your database driver.
 
     <dependency>
-       <groupId>com.googlecode.flyway-test-extensions</groupId>
+       <groupId>org.flywaydb.flyway-test-extensions</groupId>
        <artifactId>flyway-dbunit-test</artifactId>
-       <version>2.3.0.1</version>
+       <version>3.0</version>
        <scope>test</scope>
     </dependency>
 
@@ -75,7 +75,7 @@ To execute any test with H2 database call
 
 == Test Implementation ==
 
-For the test implementation it is important to setup spring test execution. A implementation example you will find here [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-dbunit/src/test/java/com/googlecode/flyway/test/sample/spring3/Spring3DBunitTest.java Spring3DBUnitTest.java].
+For the test implementation it is important to setup spring test execution. A implementation example you will find here [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-samples-dbunit/flyway-test-sample-dbunit-spring4/src/test/java/org/flywaydb/test/sample/spring4/Spring4DBunitTest.java Spring4DBUnitTest.java].
 
 === Basic Setup ===
 
