@@ -1,5 +1,3 @@
-PREPARE for 3.0
-
 ##Introduction
 
 **flyway-spring-test** add a test annotation support **FlywayTest** you can use your Flyway installation scripts inside of unit tests to setup the database as you need.<br>
@@ -12,8 +10,9 @@ Inside the maven setup example you will configure the database connection and a 
 flyway-spring-test is currently based on Spring 4. If Spring 3 support is needed use flyway-spring3-test dependency instead. <br/>
 
 ##Step by Step Integration
+https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-samples-dbunit/flyway-test-sample-dbunit-spring4/src/test/java/org/flywaydb/test/sample/spring4/Spring4DBunitTest.java
 
-A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring3) or [flyway-test-sample-spring4] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-spring4).
+A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-samples-spring/flyway-test-sample-spring3) or [flyway-test-sample-spring4] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-samples-spring/flyway-test-sample-spring4).
 
 ##Maven Setup
 ---------------
@@ -23,7 +22,7 @@ First step we include the dependency to *flyway-spring-test*.
 The project will bring a set of dependencies so you additional only need dependency to junit and your database driver.
 
     <dependency>
-       <groupId>com.googlecode.flyway-test-extensions</groupId>
+       <groupId>org.flywaydb.flyway-test-extensions</groupId>
        <artifactId>flyway-spring-test</artifactId>
        <version>3.0</version>
        <scope>test</scope> 
