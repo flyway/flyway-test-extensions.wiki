@@ -1,4 +1,3 @@
-PREPARE for 3.0
 
  * *flyway-spring-test*<br>contains all needed implementation for using annotation [FlywayTest](https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/java/org/flywaydb/test/annotation/FlywayTest.java)
  * *flyway-dbunit-test*<br>contains a test annotation support for a simple DBUnit support. This will extent the project [flyway-spring-test](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-spring-test). 
