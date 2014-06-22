@@ -1,13 +1,17 @@
 == Unreleased Version == 
 
-=== 3.0 Development ===
+== Flyway-Test-Extensions 3.0 (2014-06.23) ==
 
-* Changes 
-** Support for new flyway package structure <code>org.flywaydb</code>
-** Use new Flyway version 3.0
-** change flyway-test-extensions maven groupId to org.flywaydb.flyway-test-extensions
+* Incompatible Changes 
 ** change internal package structure to org.flywaydb.test for annotations
 ** change java compiler to source and target level 1.7
+** Use Spring 4 as default Spring Version (Spring-Test 4 has incompatible change to Spring-Test 3)
+** remove deprecated annotation configuration baseDir 
+
+* Changes
+** Use new Flyway version 3.0
+** Support for new flyway package structure <code>org.flywaydb</code>
+** change flyway-test-extensions maven groupId to org.flywaydb.flyway-test-extensions
 ** change coding samples to use 1.7 features
 ** restructure directory and package structure for samples
 *** insert new parent pom only for samples
@@ -16,7 +20,6 @@
 ** Using new Spring versions
 *** 4.0.5
 *** 3.2.9
-** remove deprecated annotation configuration baseDir 
 
 == Flyway-Test-Extensions 2.3.0.1 (2014-03.14) == 
 
