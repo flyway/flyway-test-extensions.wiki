@@ -10,9 +10,9 @@ Inside the maven setup example you will configure the database connection and a 
 flyway-spring-test is currently based on Spring 4. If Spring 3 support is needed use flyway-spring3-test dependency instead. <br/>
 
 ##Step by Step Integration
-https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-samples-dbunit/flyway-test-sample-dbunit-spring4/src/test/java/org/flywaydb/test/sample/spring4/Spring4DBunitTest.java
 
-A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-samples-spring/flyway-test-sample-spring3) or [flyway-test-sample-spring4] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-samples-spring/flyway-test-sample-spring4).
+A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring3) or [flyway-test-sample-spring4] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring4).
+
 
 ##Maven Setup
 ---------------
