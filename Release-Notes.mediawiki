@@ -1,3 +1,5 @@
+[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions
+
 == Unreleased Version == 
 
 == Flyway-Test-Extensions 3.0 (2014-06.23) ==
