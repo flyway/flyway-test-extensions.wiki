@@ -14,5 +14,3 @@ See also the source code [FlywayTest](https://github.com/flyway/flyway-test-exte
  * ***locationForMigrate*** <br>extend the default directory with the list of directories. 
 
  * ***overrideLocations*** <br>if it is set to true the content of *locationsForMigrate* will complete replace the search path for migration files. <br>Default value is *false*
-
- * ***baseDirsForMigrate***<br>extend the default directory with the list of directories and invoke migrate. ***DEPRECATED***
