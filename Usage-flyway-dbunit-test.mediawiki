@@ -14,7 +14,7 @@ flyway-dbunit-test has currently Spring 4 dependency. If Spring 3 dependency nee
 
 = Step by Step Integration =
 
-A complete project that use <i>flyway-dbunit-test</i> you will find [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-samples-dbunit/flyway-test-sample-dbunit flyway-test-sample-dbunit].
+A complete project that use <i>flyway-dbunit-test</i> you will find [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-dbunit-samples/flyway-test-sample-dbunit flyway-test-sample-dbunit].
 
 == Maven Setup == 
 
