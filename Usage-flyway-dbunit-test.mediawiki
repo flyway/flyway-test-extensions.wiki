@@ -75,7 +75,7 @@ To execute any test with H2 database call
 
 == Test Implementation ==
 
-For the test implementation it is important to setup spring test execution. A implementation example you will find here [https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-samples-dbunit/flyway-test-sample-dbunit-spring4/src/test/java/org/flywaydb/test/sample/spring4/Spring4DBunitTest.java Spring4DBUnitTest.java].
+For the test implementation it is important to setup spring test execution. A implementation example you will find here [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-test-samples/flyway-test-dbunit-samples/flyway-test-sample-dbunit-spring4/src/test/java/org/flywaydb/test/sample/spring4/Spring4DBunitTest.java Spring4DBUnitTest.java].
 
 === Basic Setup ===
 
