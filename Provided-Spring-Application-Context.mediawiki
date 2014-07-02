@@ -42,7 +42,7 @@ Provided: since 2.1
 
 Needed Properties Files: flyway.properties
 
-Source: [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/flywaySingleContext.xml flywaySingleContext.xml Source].
+Source: [https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/resources/context/context/flywaySingleContext.xml flywaySingleContext.xml Source].
 
 
 A helper context which provide a instance of Flyway. The bean definition of the bean needs a data source bean that can be found with id 'dataSourceRef'
