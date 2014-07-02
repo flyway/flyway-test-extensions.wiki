@@ -110,7 +110,8 @@ If you need a database setup before you specific test method, you can use the an
 
   @Test
   @FlywayTest
-  @DBUnitSupport(loadFilesForRun = { "INSERT", "/dbunit3/dbunit.cus1.xml" })
+  @DBUnitSupport(
+      loadFilesForRun = { "INSERT", "/dbunit3/dbunit.cus1.xml" })
   public void dummyTestMethodLoad() 
 
 Now the database will be reseted and filled with the specific dbunit insert rows before the test method will be executed.
@@ -119,7 +120,8 @@ Now the database will be reseted and filled with the specific dbunit insert rows
 
 If you need for additional test a stored version of test result after a test run you can use following specific usage of the annotation. This ispossbile on class and method level.
 
-  @DBUnitSupport(saveTableAfterRun = { "CUSTOMER", "select * from CUSTOMER" }, 
+  @DBUnitSupport(
+       saveTableAfterRun = { "CUSTOMER", "select * from CUSTOMER" }, 
        saveFileAfterRun = "target/dbunitresult/customer1.xml")
 
 This will store the result of the CUSTOMER table that will be retieved with the specific SQL statement into the file `target/dbunitresult/customer1.xml`.
