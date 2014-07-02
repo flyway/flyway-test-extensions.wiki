@@ -6,6 +6,6 @@ This implementation must be part of the application context that are used inside
 
 A example can be found 
 
- * a [example application context] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-dbunit/src/test/resources/context/dbunit_connection_applicationContext.xml)
- * a example implementation of connection factory [TestDatabaseConnectionFactory](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-dbunit/src/test/java/com/googlecode/flyway/test/sample/spring3/TestDatabaseConnectionFactory.java) 
- * usage inside a test case [Spring3DBunitConnectionFactoryTest](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-sample-dbunit/src/test/java/com/googlecode/flyway/test/sample/spring3/Spring3DBunitConnectionFactoryTest.java)
+ * a [example application context] (https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-test-samples/flyway-test-dbunit-samples/flyway-test-sample-dbunit/src/test/resources/context/dbunit_connection_applicationContext.xml)
+ * a example implementation of connection factory [TestDatabaseConnectionFactory](https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-test-samples/flyway-test-dbunit-samples/flyway-test-sample-dbunit/src/test/java/org/flywaydb/test/sample/spring3/TestDatabaseConnectionFactory.java) 
+ * usage inside a test case [Spring3DBunitConnectionFactoryTest](https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-test-samples/flyway-test-dbunit-samples/flyway-test-sample-dbunit/src/test/java/org/flywaydb/test/sample/spring3/SpringDBunitConnectionFactoryTest.java)
