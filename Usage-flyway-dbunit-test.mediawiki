@@ -74,7 +74,7 @@ Used system properties:
 To execute any test with H2 database call 
 
      
-     mvn test -P h2-test
+  mvn test -P h2-test
 
 == Test Implementation ==
 
@@ -82,9 +82,12 @@ For the test implementation it is important to setup spring test execution. A im
 
 === Basic Setup ===
 
-    @RunWith(SpringJUnit4ClassRunner.class)
-    @ContextConfiguration(locations = {"/context/simple_applicationContext.xml" })
-    @TestExecutionListeners({DependencyInjectionTestExecutionListener.class,FlywayDBUnitTestExecutionListener.class })
+  @RunWith(SpringJUnit4ClassRunner.class)
+  @ContextConfiguration(locations = {"/context/simple_applicationContext.xml" })
+  @TestExecutionListeners({
+        DependencyInjectionTestExecutionListener.class,
+        FlywayDBUnitTestExecutionListener.class 
+  })
 
 * For this setup we use the spring runner fpr JUnit.
 * The ContextConfiguration specifies which spring xml files should be loaded.<br>If you need more than one configuration file specify as seperate files in the location list.<br>The files normally will be searched in your classpath.
@@ -94,9 +97,9 @@ For the test implementation it is important to setup spring test execution. A im
 
 If you need a database setup before you start any test you can use the annotation a class level.
 
-    @FlywayTest
-    @DBUnitSupport(loadFilesForRun = { "INSERT", "/dbunit3/dbunit.cus1.xml" })
-    public class Spring3DBUnitTest 
+  @FlywayTest
+  @DBUnitSupport(loadFilesForRun = { "INSERT", "/dbunit3/dbunit.cus1.xml" })
+  public class Spring3DBUnitTest 
 
 
 The database will be reseted afterwards the dbunit support will inserted all insert rows form the file `dbunit/dbunit.cus1.xml`. The test of the class will start after all test setups are done.
@@ -105,10 +108,10 @@ The database will be reseted afterwards the dbunit support will inserted all ins
 
 If you need a database setup before you specific test method, you can use the annotation at method level.
 
-   @Test
-   @FlywayTest
-   @DBUnitSupport(loadFilesForRun = { "INSERT", "/dbunit3/dbunit.cus1.xml" })
-   public void dummyTestMethodLoad() 
+  @Test
+  @FlywayTest
+  @DBUnitSupport(loadFilesForRun = { "INSERT", "/dbunit3/dbunit.cus1.xml" })
+  public void dummyTestMethodLoad() 
 
 Now the database will be reseted and filled with the specific dbunit insert rows before the test method will be executed.
 
@@ -116,7 +119,7 @@ Now the database will be reseted and filled with the specific dbunit insert rows
 
 If you need for additional test a stored version of test result after a test run you can use following specific usage of the annotation. This ispossbile on class and method level.
 
-    @DBUnitSupport(saveTableAfterRun = { "CUSTOMER", "select * from CUSTOMER" }, 
+  @DBUnitSupport(saveTableAfterRun = { "CUSTOMER", "select * from CUSTOMER" }, 
        saveFileAfterRun = "target/dbunitresult/customer1.xml")
 
 This will store the result of the CUSTOMER table that will be retieved with the specific SQL statement into the file `target/dbunitresult/customer1.xml`.
