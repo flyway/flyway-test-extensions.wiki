@@ -2,13 +2,13 @@
 
 = Unreleased Version 3.x ==
 
-== Unreleased Version 3.0.1 ==
+== Flyway-Test-Extensions 3.0.1 (2014-11-28) ==
 * FlywayTest annotation will no longer invoke the init task per default. 
 * Change class compile level
 ** spring 4 will be compiled with 1.6 level
 ** spring 3 and spring 2.5.6 will be compiled with 1.5 level
 
-== Flyway-Test-Extensions 3.0 (2014-06.23) ==
+== Flyway-Test-Extensions 3.0 (2014-06-23) ==
 
 * Incompatible Changes 
 ** change internal package structure to org.flywaydb.test for annotations
