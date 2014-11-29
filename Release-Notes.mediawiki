@@ -2,6 +2,15 @@
 
 = Unreleased Version 3.x ==
 
+* Support for new Flyway Version 3.1
+** new annotation 'invokeBaselineDB'
+* change Spring dependencies
+** 3.1.12
+** 4.1.2
+
+* Incompatible Changes 
+** mark annotation 'invokeInitDB' as deprecated and use 'invokeBaselineDB' instead
+
 == Flyway-Test-Extensions 3.0.1 (2014-11-28) ==
 * FlywayTest annotation will no longer invoke the init task per default. 
 * Change class compile level
