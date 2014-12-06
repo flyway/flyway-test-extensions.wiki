@@ -7,6 +7,7 @@
 * change Spring dependencies
 ** 3.1.12
 ** 4.1.2
+* Support annotation FlywayTest and DbunitTest also for base test class (thanks Lukasz Wozniak)
 
 * Incompatible Changes 
 ** mark annotation 'invokeInitDB' as deprecated and use 'invokeBaselineDB' instead
