@@ -15,7 +15,7 @@ A complete project that use __flyway-spring-test__ you will find [flyway-test-sa
 
 
 ##Maven Setup
----------------
+-------------
 For your project under test we must extent your Maven pom.xml file. 
 
 First step we include the dependency to *flyway-spring-test*. 
@@ -24,7 +24,7 @@ The project will bring a set of dependencies so you additional only need depende
     <dependency>
        <groupId>org.flywaydb.flyway-test-extensions</groupId>
        <artifactId>flyway-spring-test</artifactId>
-       <version>3.0</version>
+       <version>3.1</version>
        <scope>test</scope> 
     </dependency>
 
