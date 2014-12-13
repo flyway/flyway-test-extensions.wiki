@@ -1,6 +1,8 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version 3.1 ==
+== Unreleased Version ==
+
+== Flyway-Test-Extensions 3.1 (2014-12-13) ==
 
 * Support for new Flyway Version 3.1
 ** new annotation 'invokeBaselineDB'
