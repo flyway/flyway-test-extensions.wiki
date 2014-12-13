@@ -7,7 +7,7 @@ See also the source code [FlywayTest](https://github.com/flyway/flyway-test-exte
 
  * ***invokeCleanDB***<br>execute flyway command clean.<br> Default value is *true*
 
- * ***invokeInitDB***<br>execute flyway command init.<br> Default value is *true*
+ * ***invokeBaselineDB***<br>execute flyway command baseline.<br> Default value is *false*
 
  * ***invokeMigrateDB***<br> execute flyway command migrate.<br> Default value is *true*
 
