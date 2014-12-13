@@ -1,6 +1,10 @@
 
- * *flyway-spring-test*<br>contains all needed implementation for using annotation [FlywayTest](https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/java/org/flywaydb/test/annotation/FlywayTest.java)
- * *flyway-dbunit-test*<br>contains a test annotation support for a simple DBUnit support. This will extent the project [flyway-spring-test](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-spring-test). 
+ * *flyway-spring-test*<br>contains all needed implementation for using annotation [FlywayTest](https://github.com/flyway/flyway-test-extensions/blob/master/flyway-test-extensions/flyway-spring-test/src/main/java/org/flywaydb/test/annotation/FlywayTest.java) compatible with spring version 4
+   * *flyway-spring3-test* compatible for spring 3
+   * *flyway-spring4-test* compatible for spring 4
+ * *flyway-dbunit-test*<br>contains a test annotation support for a simple DBUnit support. This will extent the project [flyway-spring-test](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-spring-test). compatible with spring version 4
+   * *flyway-dbunit-spring3-test* compatible for spring 3
+   * *flyway-dbunit-spring4-test* compatible for spring 4
  * *flyway-test-samples*<br> contains all sample projects
    * *flyway-test-spring-samples*<br> contains all samples for spring
      * *flyway-test-sample-spring4*<br>shows a example usage of _flyway-spring-test_ with Spring version 4.x
