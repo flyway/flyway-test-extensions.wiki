@@ -2,6 +2,14 @@
 
 == Unreleased Version ==
 
+== Flyway-Test-Extensions 3.2.1 (2015-03-21) ==
+
+* Support for new Flyway Version 3.2.1
+
+== Flyway-Test-Extensions 3.2 (2015-03-21) ==
+
+* Support for new Flyway Version 3.2
+
 == Flyway-Test-Extensions 3.1 (2014-12-13) ==
 
 * Support for new Flyway Version 3.1
