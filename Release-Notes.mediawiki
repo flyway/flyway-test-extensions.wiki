@@ -2,6 +2,10 @@
 
 == Unreleased Version ==
 
+* Add a spring-boot test example
+* change Spring dependencies
+** 4.1.5
+
 == Flyway-Test-Extensions 3.2.1 (2015-03-21) ==
 
 * Support for new Flyway Version 3.2.1
