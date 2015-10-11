@@ -1,7 +1,12 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version ==
+== Unreleased Version 3.2.2 ==
 
+Plan
+* https://github.com/flyway/flyway-test-extensions/issues/21
+* https://github.com/flyway/flyway-test-extensions/issues/22
+
+Fixed
 * Add a spring-boot test example
 * change Spring dependencies
 ** 4.1.5
