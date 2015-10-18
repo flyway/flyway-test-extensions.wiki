@@ -2,14 +2,12 @@
 
 == Unreleased Version 3.2.1.1 ==
 
-Plan
-* https://github.com/flyway/flyway-test-extensions/issues/21
-
 Fixed
 * Add a spring-boot test example
 * change Spring dependencies
 ** 4.1.5
-* https://github.com/flyway/flyway-test-extensions/issues/22
+* https://github.com/flyway/flyway-test-extensions/issues/22 remove SLF4J dependency
+* https://github.com/flyway/flyway-test-extensions/issues/21 implement Spring 4  
 
 == Flyway-Test-Extensions 3.2.1 (2015-03-21) ==
 
