@@ -5,9 +5,9 @@
 Fixed
 * Add a spring-boot test example
 * change Spring dependencies
-** 4.1.5
+** 4.2.2
 * https://github.com/flyway/flyway-test-extensions/issues/22 remove SLF4J dependency
-* https://github.com/flyway/flyway-test-extensions/issues/21 implement Spring 4  
+* https://github.com/flyway/flyway-test-extensions/issues/21 implement Spring 4 FlywayTestExecutionLister will run before SqlScriptsTestExecutionListener 
 
 == Flyway-Test-Extensions 3.2.1 (2015-03-21) ==
 
