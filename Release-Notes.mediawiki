@@ -1,13 +1,15 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version 3.2.1.1 ==
+== Unreleased Version ==
 
-Fixed
+== Flyway-Test-Extensions 3.2.1.1 (2015-10-18) ==
+
 * Add a spring-boot test example
-* change Spring dependencies
+* change Spring dependency
 ** 4.2.2
-* https://github.com/flyway/flyway-test-extensions/issues/22 remove SLF4J dependency
-* https://github.com/flyway/flyway-test-extensions/issues/21 implement Spring 4 FlywayTestExecutionLister will run before SqlScriptsTestExecutionListener 
+* Issues
+** https://github.com/flyway/flyway-test-extensions/issues/22 remove SLF4J dependency
+** https://github.com/flyway/flyway-test-extensions/issues/21 implement Ordered interface of Spring 4. FlywayTestExecutionLister will run before SqlScriptsTestExecutionListener 
 
 == Flyway-Test-Extensions 3.2.1 (2015-03-21) ==
 
