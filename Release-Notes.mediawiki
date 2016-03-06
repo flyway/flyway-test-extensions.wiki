@@ -2,6 +2,13 @@
 
 == Unreleased Version ==
 
+== Flyway-Test-Extensions 4.0 (2016-03-06) ==
+
+* Support for new Flyway version 4.0
+* Update to new Spring version 4.2.5.RELEASE
+* Update to new Spring version 3.2.16.RELEASE
+* Update to new Spring-Boot version 1.3.3.RELEASE
+
 == Flyway-Test-Extensions 3.2.1.1 (2015-10-18) ==
 
 * Add a spring-boot test example
