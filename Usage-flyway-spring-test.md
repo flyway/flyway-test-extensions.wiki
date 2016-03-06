@@ -24,7 +24,7 @@ The project will bring a set of dependencies so you additional only need depende
     <dependency>
        <groupId>org.flywaydb.flyway-test-extensions</groupId>
        <artifactId>flyway-spring-test</artifactId>
-       <version>3.1</version>
+       <version>4.0</version>
        <scope>test</scope> 
     </dependency>
 
