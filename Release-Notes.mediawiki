@@ -2,6 +2,11 @@
 
 == Unreleased Version ==
 
+== Flyway-Test-Extensions 4.0.1 (2016-05-15) ==
+
+* Support for new Flyway version 4.0.1
+* Fixed enhancement [https://github.com/flyway/flyway-test-extensions/issues/25 Issue 25]<br/> [https://github.com/flyway/flyway-test-extensions/wiki/Usage-of-Annotation-FlywayTest @FlywayTest] support for named Flyway instance.
+
 == Flyway-Test-Extensions 4.0 (2016-03-06) ==
 
 * Support for new Flyway version 4.0
