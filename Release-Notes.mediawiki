@@ -20,8 +20,8 @@
 * change Spring dependency
 ** 4.2.2
 * Issues
-** [https://github.com/flyway/flyway-test-extensions/issues/22 22] remove SLF4J dependency
-** [https://github.com/flyway/flyway-test-extensions/issues/21 21] implement Ordered interface of Spring 4. FlywayTestExecutionLister will run before SqlScriptsTestExecutionListener 
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/22 22] remove SLF4J dependency
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/21 21] implement Ordered interface of Spring 4. FlywayTestExecutionLister will run before SqlScriptsTestExecutionListener 
 
 == Flyway-Test-Extensions 3.2.1 (2015-03-21) ==
 
