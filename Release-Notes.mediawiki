@@ -2,6 +2,12 @@
 
 == Unreleased Version ==
 
+== Flyway-Test-Extensions 4.1.0 (2017-05-01) ==
+* Support for Flyway version 4.1.2
+
+* Incompatible Changes 
+** remove annotation 'invokeInitDB'. Follow the base implementation of Flyway
+
 == Flyway-Test-Extensions 4.0.1 (2016-05-15) ==
 
 * Support for new Flyway version 4.0.1
