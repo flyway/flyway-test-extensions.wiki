@@ -119,7 +119,7 @@ A special version of this invocation is to extent the base directory with a list
 
 With this setup the annotation will do two migration steps.
  * clean database
- * init database
+ * baseline database
  * extend the default directory `sampletest3` with directory `loadmsql` and execute all migrations
 
 ## Sample Appication Context
