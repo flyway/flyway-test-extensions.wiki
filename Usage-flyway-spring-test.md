@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 
 **flyway-spring-test** add a test annotation support **FlywayTest** you can use your Flyway installation scripts inside of unit tests to setup the database as you need.<br>
 The annotation can be used on class and method level.
@@ -9,12 +9,12 @@ Inside the maven setup example you will configure the database connection and a 
 **Attention:** <br/>
 flyway-spring-test is currently based on Spring 4. If Spring 3 support is needed use flyway-spring3-test dependency instead. <br/>
 
-##Step by Step Integration
+## Step by Step Integration
 
 A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring3) or [flyway-test-sample-spring4] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring4).
 
 
-##Maven Setup
+## Maven Setup
 -------------
 For your project under test we must extent your Maven pom.xml file. 
 
@@ -121,6 +121,16 @@ With this setup the annotation will do two migration steps.
  * clean database
  * baseline database
  * extend the default directory `sampletest3` with directory `loadmsql` and execute all migrations
+
+### Database with Before Annotation
+
+If you need for each test a idetically database setup you can combine the @FlywayTest annotation together with the JUnit @Before annotation
+
+    @Before
+    @FlywayTest
+    public void beforeSetup() 
+
+Now the database will be reseted before each test method.
 
 ## Sample Appication Context
 
