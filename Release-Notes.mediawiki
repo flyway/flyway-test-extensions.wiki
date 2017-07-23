@@ -6,7 +6,7 @@
 ** Example for Spring 5 (issue [https://github.com/flyway/flyway-test-extensions/issues/29 #29])
 ** new Spring Version 4.3.x (issue [https://github.com/flyway/flyway-test-extensions/issues/28 #28])
 * New Feature
-** FlywayTest can aslo be used as a @Before annotation  (issue [https://github.com/flyway/flyway-test-extensions/issues/30 #30])
+** FlywayTest can aslo be used as a @Before annotation  (issue [https://github.com/flyway/flyway-test-extensions/issues/31 #31])
 
 == Flyway-Test-Extensions 4.1.0 (2017-05-01) ==
 * Support for Flyway version 4.1.2
