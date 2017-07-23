@@ -1,12 +1,15 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version (4.2) ==
+== Unreleased Version (4.2.x) ==
+
+== Flyway-Test-Extensions 4.2.0 (2017-07-23) ==
 * Version updates
 ** Support for Flyway Version 4.2 (issue [https://github.com/flyway/flyway-test-extensions/issues/27 #27])
 ** Example for Spring 5 (issue [https://github.com/flyway/flyway-test-extensions/issues/29 #29])
 ** new Spring Version 4.3.x (issue [https://github.com/flyway/flyway-test-extensions/issues/28 #28])
+** new Spring Boot Version 1.5.3 (issue [https://github.com/flyway/flyway-test-extensions/issues/30 #30])
 * New Feature
-** FlywayTest can aslo be used as a @Before annotation  (issue [https://github.com/flyway/flyway-test-extensions/issues/31 #31])
+** FlywayTest can also be used as a before annotation  (issue [https://github.com/flyway/flyway-test-extensions/issues/31 #31])
 
 == Flyway-Test-Extensions 4.1.0 (2017-05-01) ==
 * Support for Flyway version 4.1.2
