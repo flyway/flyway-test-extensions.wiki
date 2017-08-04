@@ -3,10 +3,10 @@
 == Unreleased Version (4.2.x) ==
 
 * Version Udpate
-** Issue [https://github.com/flyway/flyway-test-extensions/issues/34 #34] Update Spring Boot Version - thanks to [https://github.com/eddumelendez]
-** Issue [https://github.com/flyway/flyway-test-extensions/issues/32 #32] Update Spring Version - thanks to [https://github.com/eddumelendez]
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/34 #34] Update Spring Boot Version - thanks to [https://github.com/eddumelendez eddumelendez] 
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/32 #32] Update Spring Version - thanks to [https://github.com/eddumelendez eddumelendez]
 * Bug fix
-** Issue [https://github.com/flyway/flyway-test-extensions/issues/33 #33] Fix for ExecutionListenerHelper - thanks to [https://github.com/eddumelendez]
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/33 #33] Fix for ExecutionListenerHelper - thanks to [https://github.com/eddumelendez eddumelendez]
 
 == Flyway-Test-Extensions 4.2.0 (2017-07-23) ==
 * Version updates
