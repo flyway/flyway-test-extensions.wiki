@@ -7,6 +7,8 @@
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/32 #32] Update Spring Version - thanks to [https://github.com/eddumelendez eddumelendez]
 * Bug fix
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/33 #33] Fix for ExecutionListenerHelper - thanks to [https://github.com/eddumelendez eddumelendez]
+* New Feature
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/37 #37] Add test support for multible Flyway instance - thanks to [https://github.com/eddumelendez eddumelendez]
 
 == Flyway-Test-Extensions 4.2.0 (2017-07-23) ==
 * Version updates
