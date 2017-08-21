@@ -138,8 +138,8 @@ If you need a database setup for more than one database schemas or database inst
 This annotation can also be used at class, before or method level. Following exmple show the usage on class level.
 
     @FlywayTests ( value = {
-	@FlywayTest(flywayName = "flyway1"), // Flyway configuration for database 1
-	@FlywayTest(flywayName = "flyway2")  // Flyway configuration for database 2,
+	  @FlywayTest(flywayName = "flyway1"), // Flyway configuration for database 1
+	  @FlywayTest(flywayName = "flyway2")  // Flyway configuration for database 2,
     })
     public class
 
