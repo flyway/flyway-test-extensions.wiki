@@ -50,7 +50,7 @@ Here a step by step example:
             <dependency>
                  <groupId>org.junit.jupiter</groupId>
                  <artifactId>junit-jupiter-engine</artifactId>
-                 <version>5.0.1</version>
+                 <version>5.0.2</version>
              </dependency>
           </dependencies>
 
