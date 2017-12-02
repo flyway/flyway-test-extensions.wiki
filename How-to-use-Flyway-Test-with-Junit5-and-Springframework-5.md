@@ -1,6 +1,6 @@
 For usage **FlywayTest** annotation with **Junit5** is a little different as with Junit 4.
 
-A example setup exist in the project [flyway-spring5-test](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-junit5)
+A example setup exist in the project [flyway-test-junit5](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-junit5)
 
 Here a step by step example:
 
@@ -9,7 +9,7 @@ Here a step by step example:
 	   <dependency>
 	       <groupId>org.flywaydb.flyway-test-extensions</groupId>
 	       <artifactId>flyway-spring5-test</artifactId>
-	       <version>4.2.1.2</version>
+	       <version>4.2.0.2</version>
 	       <scope>test</scope> 
 	   </dependency>
 
@@ -73,4 +73,8 @@ Here a step by step example:
              @Test
              public void currentTest() {
 
- 
+
+**Remarks**
+The annotation _@FlywayTest_ in a Junit5 environmnet work only together wird the SpringExtension.<br/>
+_@FlywayTest_ can be used as class, method annotation or together with Junit5 annotation _@BeforeEach_. <br/>
+A combintion with annotation _@BeforeAll_ is not implemented. in this case use _@FlywayTest_ at class annotation.
