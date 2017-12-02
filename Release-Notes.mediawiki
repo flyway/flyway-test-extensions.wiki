@@ -1,6 +1,8 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version (4.2.0.2 planned for 2017-12-0x) ==
+== Unreleased Version (4.2.x) ==
+
+== Flyway-Test-Extensions 4.2.0.2 (2017-12-02) ==
 
 * Version Update 
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/45 #45] Update Spring Versions
