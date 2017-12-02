@@ -75,6 +75,6 @@ Here a step by step example:
 
 
 **Remarks**
-The annotation _@FlywayTest_ in a Junit5 environmnet work only together with _SpringExtension.class_.<br/>
-_@FlywayTest_ can be used as class, method annotation or together with Junit5 annotation _@BeforeEach_. <br/>
-A combintion with annotation _@BeforeAll_ is not implemented. in this case use _@FlywayTest_ at class annotation.
+The annotation **@FlywayTest** in a JUnit5 environmnet work only together with **SpringExtension.class**.<br/>
+**@FlywayTest** can be used as class, method annotation or together with Junit5 annotation **@BeforeEach**. <br/>
+A combination with annotation **@BeforeAll** is not implemented. In this case use **@FlywayTest** as class annotation.
