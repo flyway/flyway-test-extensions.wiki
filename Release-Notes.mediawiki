@@ -11,6 +11,7 @@
 
 * Bug fix
 ** Correct Readme - thanks to [https://github.com/hafarey hafarey] 
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/54 #54] FlywayTests annotation work together with Before and BeforeEach annotation.
 
 == Flyway-Test-Extensions 4.2.0.2 (2017-12-02) ==
 
