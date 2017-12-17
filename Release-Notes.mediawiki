@@ -5,6 +5,9 @@
 * Version Update
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/47 #47] Update to new Flyway Version 5.0.0
 
+* Incompatible Changes 
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/50 #50] defailt compiler version is now 1.8. see also [https://flywaydb.org/documentation/releaseNotes Flyway Release Notes] (Issue [https://github.com/flyway/flyway/issues/1692 #1692])
+
 == Flyway-Test-Extensions 4.2.0.2 (2017-12-02) ==
 
 * Version Update 
