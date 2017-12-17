@@ -9,6 +9,9 @@
 * Incompatible Changes 
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/50 #50] default java compiler version is now 1.8. see also [https://flywaydb.org/documentation/releaseNotes Flyway Release Notes] (Issue [https://github.com/flyway/flyway/issues/1692 #1692])
 
+* Bug fix
+** Correct Readme - thanks to [https://github.com/hafarey hafarey] 
+
 == Flyway-Test-Extensions 4.2.0.2 (2017-12-02) ==
 
 * Version Update 
