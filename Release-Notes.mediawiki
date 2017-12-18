@@ -9,6 +9,9 @@
 * Incompatible Changes 
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/50 #50] default java compiler version is now 1.8. see also [https://flywaydb.org/documentation/releaseNotes Flyway Release Notes] (Issue [https://github.com/flyway/flyway/issues/1692 #1692])
 
+* New Feature
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/51 #51] FlywayTest and FlywayTests annotation work together with Junit4 BeforeClass or Junit5 BeforeAll annotation. 
+
 * Bug fix
 ** Correct Readme - thanks to [https://github.com/hafarey hafarey] 
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/54 #54] FlywayTests annotation work together with Before and BeforeEach annotation.
