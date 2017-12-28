@@ -11,6 +11,7 @@
 
 * New Feature
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/51 #51] FlywayTest and FlywayTests annotation work together with Junit4 BeforeClass or Junit5 BeforeAll annotation. 
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/48 #48] FlywayTest and FlywayTests annotation support for TestNG annotation BeforeClass and BeforeMethod. 
 
 * Bug fix
 ** Correct Readme - thanks to [https://github.com/hafarey hafarey] 
