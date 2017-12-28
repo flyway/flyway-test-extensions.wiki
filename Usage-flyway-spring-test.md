@@ -11,7 +11,12 @@ flyway-spring-test is currently based on Spring 4. If Spring 3 support is needed
 
 ## Step by Step Integration
 
-A complete project that use __flyway-spring-test__ you will find [flyway-test-sample-spring3] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring3) or [flyway-test-sample-spring4] (https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring4).
+A complete project that use __flyway-spring-test__ you will find 
+* [flyway-test-sample-spring3](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring3)
+* [flyway-test-sample-spring4](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring4).
+* [flyway-test-sample-spring5](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-sample-spring5).
+* [flyway-test-junit5](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-junit5).
+* [flyway-test-testng](https://github.com/flyway/flyway-test-extensions/tree/master/flyway-test-extensions/flyway-test-samples/flyway-test-spring-samples/flyway-test-testng).
 
 
 ## Maven Setup
@@ -24,7 +29,7 @@ The project will bring a set of dependencies so you additional only need depende
     <dependency>
        <groupId>org.flywaydb.flyway-test-extensions</groupId>
        <artifactId>flyway-spring-test</artifactId>
-       <version>4.0</version>
+       <version>5.0.0</version>
        <scope>test</scope> 
     </dependency>
 
@@ -79,7 +84,7 @@ For the test implementation it is important to setup spring test execution. A im
 
 ### Basic Setup
 
-    @RunWith(SpringJUnit4ClassRunner.class)
+    @RunWith(SpringRunner.class)
     @ContextConfiguration(locationsForMirgation = {"/context/flywayContainerContext.xml" })
     @TestExecutionListeners({DependencyInjectionTestExecutionListener.class,
                              FlywayTestExecutionListener.class })
