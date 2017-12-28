@@ -1,6 +1,8 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version (5.0.x) ==
+== Unreleased Version (5.x) ==
+
+== Flyway-Test-Extensions 5.0.0 (2017-12-28) ==
 
 * Version Update
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/47 #47] Update to new Flyway Version 5.0.3
