@@ -1,6 +1,14 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version (5.x) ==
+== Unreleased Version (5.2.x) ==
+
+== Unreleased Version (5.1.x) ==
+
+* Changes 
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/59 #59] Support for Flyway 5.1.x  see Flyway issue [https://github.com/flyway/flyway/issues/1928 #1928]
+
+* Incompatible Changes 
+** support for Spring 2.5 removed [https://github.com/flyway/flyway-test-extensions/issues/61 #61]
 
 == Flyway-Test-Extensions 5.0.0 (2017-12-28) ==
 
