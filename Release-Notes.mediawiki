@@ -2,8 +2,11 @@
 
 == Unreleased Version (5.2.x) ==
 
-* Planned
+==  Flyway-Test-Extensions 5.2.1 (2018-11-25) ==
+
+* Changes 
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/65 #65] remove usage of Flyway API that marked as deprecated 
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/66 #66] support of Flyway ClassicConfguration for FlywayHelperFactory  
 
 
 ==  Flyway-Test-Extensions 5.2.0 (2018-11-24) ==
