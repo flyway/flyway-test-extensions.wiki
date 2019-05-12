@@ -13,7 +13,7 @@
 * Changes
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/73 #73] update to Flyway version 5.2.4
 * New Features
-** Issue [https://github.com/flyway/flyway-test-extensions/issues/49 #49] provide a direct integration for JUnit5
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/49 #49] provide a direct integration for JUnit5. FlywayTestExtension.class for @ExtendWih and annotation @FlywayTestExtension
 
 ==  Flyway-Test-Extensions 5.2.1 (2018-11-25) ==
 
