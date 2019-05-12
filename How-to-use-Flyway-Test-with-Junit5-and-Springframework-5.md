@@ -4,12 +4,12 @@ A example setup exist in the project [flyway-test-junit5](https://github.com/fly
 
 Here a step by step example:
 
-1. Add **flyway-spring5-test** as dependency to your project.<br/> Junit5 integration will only work with springframework 5 and **flyway-spring-test** is currently based on springframework 4.
+1. Add **flyway-test** as dependency to your project.<br/> Junit5 integration will only work with springframework 5.
 
 	   <dependency>
 	       <groupId>org.flywaydb.flyway-test-extensions</groupId>
-	       <artifactId>flyway-spring5-test</artifactId>
-	       <version>4.2.0.2</version>
+	       <artifactId>flyway-test</artifactId>
+	       <version>5.2.4</version>
 	       <scope>test</scope> 
 	   </dependency>
 
@@ -19,21 +19,25 @@ Here a step by step example:
 			<groupId>org.junit.jupiter</groupId>
 			<artifactId>junit-jupiter-api</artifactId>
 			<version>5.0.2</version>
+  	                <scope>test</scope> 
 		</dependency>
 		<dependency>
 			<groupId>org.junit.jupiter</groupId>
 			<artifactId>junit-jupiter-engine</artifactId>
 			<version>5.0.2</version>
+  	                <scope>test</scope> 
 		</dependency>
 		<dependency>
 			<groupId>org.junit.platform</groupId>
 			<artifactId>junit-platform-engine</artifactId>
 			<version>1.0.2</version>
+  	                <scope>test</scope> 
 		</dependency>
 		<dependency>
 			<groupId>org.junit.platform</groupId>
 			<artifactId>junit-platform-launcher</artifactId>
 			<version>1.0.2</version>
+  	                <scope>test</scope> 
 		</dependency>
 
 1. Add Junit5 dependencies to surefire plugin. Currently we tested it only with surefire plugin 2.19.1
@@ -54,27 +58,68 @@ Here a step by step example:
              </dependency>
           </dependencies>
 
-1. Test class setup. Important use here the new **Junit5** annotation **@ExtendWith**, **@Test**, ...
+1. Test class setup. Important use here the new **Junit5** annotation **@ExtendWith**, **@Test**, ...<br/>
+  It exist three possibility to implement integrate it.
+   1. Use annotation `@FlywayTestExtension` are shortcut combination with `SprintExtension.class` 
 
-         import org.junit.jupiter.api.Test;
-         import org.junit.jupiter.api.extension.ExtendWith;
-         import org.springframework.test.context.junit.jupiter.SpringExtension;
+                import org.junit.jupiter.api.Test;
+                import org.flywaydb.test.junit5.annotation.FlywayTestExtension;
+            
+                @ContextConfiguration(locations = { "/context/test_applicationContext.xml" })
+                @FlywayTestExtension
+                @FlywayTest
+                public class SampleTest {
+                     ...
+                    @BeforeEach ...
+            
+                    @FlywayTest
+                    @Test
+                    public void currentTest() {
 
-         @ExtendWith({SpringExtension.class}) 
-         @ContextConfiguration(locations = { "/context/test_applicationContext.xml" })
-         @TestExecutionListeners({ DependencyInjectionTestExecutionListener.class,
-              FlywayTestExecutionListener.class })
-         @FlywayTest
-         public class SampleTest {
-             ...
-             @BeforeEach ...
+   1. Use JUnit5 extension `FlywayTestExtension` together with `SprintExtension.class`
 
-             @FlywayTest
-             @Test
-             public void currentTest() {
+
+                import org.junit.jupiter.api.Test;
+                import org.flywaydb.test.junit5.FlywayTestExtension;
+            
+                import org.springframework.test.context.junit.jupiter.SpringExtension;
+
+                @ExtendWith({SpringExtension.class}) 
+                @ExtendWith({FlywayTestExtenstion.class}) 
+                @ContextConfiguration(locations = { "/context/test_applicationContext.xml" })
+                @FlywayTest
+                public class SampleTest {
+                     ...
+                    @BeforeEach ...
+            
+                    @FlywayTest
+                    @Test
+                    public void currentTest() {
+
+
+   1. With old Spring style configuration
+
+
+                 import org.junit.jupiter.api.Test;
+                 import org.junit.jupiter.api.extension.ExtendWith;
+                 import org.springframework.test.context.junit.jupiter.SpringExtension;
+
+                 @ExtendWith({SpringExtension.class}) 
+                 @ContextConfiguration(locations = { "/context/test_applicationContext.xml" })
+                 @TestExecutionListeners({ DependencyInjectionTestExecutionListener.class,
+                      FlywayTestExecutionListener.class })
+                 @FlywayTest
+                 public class SampleTest {
+                             ...
+                     @BeforeEach ...
+
+                     @FlywayTest
+                     @Test
+                     public void currentTest() {
 
 
 **Remarks**
+
 The annotation **@FlywayTest** in a JUnit5 environmnet work only together with **SpringExtension.class**.<br/>
 **@FlywayTest** can be used as class, method annotation or together with Junit5 annotation **@BeforeEach**. <br/>
 A combination with annotation **@BeforeAll** is not implemented. In this case use **@FlywayTest** as class annotation.
