@@ -10,7 +10,7 @@
 
 == Unreleased Version (5.2.x) ==
 
-==  Flyway-Test-Extensions 5.2.4 (2019-05-13) ==
+==  Flyway-Test-Extensions 5.2.4 (2019-05-14) ==
 
 * Changes
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/73 #73] update to Flyway version 5.2.4
@@ -26,7 +26,7 @@
 
 ==  Flyway-Test-Extensions 5.2.0 (2018-11-24) ==
 
-* Changes 
+* New Feature
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/60 #60] Support for Flyway 5.2.x 
 
 ==  Flyway-Test-Extensions 5.1.0 (2018-10-21) ==
