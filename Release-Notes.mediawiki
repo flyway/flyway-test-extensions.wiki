@@ -2,13 +2,17 @@
 
 == Unreleased Version (6.0.x) ==
 
+==  Flyway-Test-Extensions 6.0.0 (2019-10-03) ==
+
 * Changes
+** Issue [https://github.com/flyway/flyway-test-extensions/issues/75 #75] Update to spring framework version 5.2.0, 4.3.25
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/10 #10] extract the FlywayTest annotation into a own module `flyway-test`
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/70 #70] dependency to Flyway version 6.0
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/71 #71] Update to spring framework version 5.1.6, 4.3.23
 ** Issue [https://github.com/flyway/flyway-test-extensions/issues/72 #72] Update dbunit dependency to version 2.6.0
 
-== Unreleased Version (5.2.x) ==
+* Information
+** Flyway itself have incompatible change for Spring Boot version 1.x and 2.1. Out of the box it will only work with Spring Boot 2.2.
 
 ==  Flyway-Test-Extensions 5.2.4 (2019-05-14) ==
 
