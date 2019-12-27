@@ -1,6 +1,13 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version (6.0.x) ==
+== Unreleased Version (6.1.x) ==
+
+==  Flyway-Test-Extensions 6.1.0 (2019-12-27) ==
+
+* Changes
+** Update Flyway dependency to 6.1.3
+** Update Spring Framework dependency to 5.2.2
+** Update Spring Boot dependency to 2.2.2
 
 ==  Flyway-Test-Extensions 6.0.0 (2019-10-03) ==
 
