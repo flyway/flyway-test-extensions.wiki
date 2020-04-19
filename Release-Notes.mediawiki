@@ -1,6 +1,12 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version (6.1.x) ==
+== Unreleased Version (6.3.x) ==
+
+==  Flyway-Test-Extensions 6.3.3 (2020-04-19) ==
+
+* Changes
+** Update Flyway dependency to 6.3.3
+** Update Version Header
 
 ==  Flyway-Test-Extensions 6.1.0 (2019-12-27) ==
 
