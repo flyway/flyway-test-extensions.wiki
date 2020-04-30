@@ -178,7 +178,7 @@
 *** 4.0.5
 *** 3.2.9
 
-== Flyway-Test-Extensions 2.3.0.1 (2014-03.14) == 
+== Flyway-Test-Extensions 2.3.0.1 (2014-03-14) == 
 
 * Changes
 ** Support for Spring 4 (from Anders Jacobsson)
@@ -190,14 +190,14 @@
 ** change junit version to 4.11
 ** remove Google Code Maven Upload Plugin
 
-== Flyway-Test-Extensions 2.3 (2014-01.18) == 
+== Flyway-Test-Extensions 2.3 (2014-01-18) == 
 
 * Changes 
 ** Move to git hub
 ** change flyway dependency to 2.3
 ** change dbunit dependency to 2.4.9
 
-== Flyway-Test-Extensions 2.2.1 (2013-09.12) == 
+== Flyway-Test-Extensions 2.2.1 (2013-09-12) == 
 
 * Changes 
 ** issue 16 avoid leaking database connection in DbUnit part. (Thanks Avaz) 
