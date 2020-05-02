@@ -2,6 +2,11 @@
 
 == Unreleased Version (6.3.x) ==
 
+* Changes
+** issue #81 Update Spring Framework Version 5.2.6
+** issue #83 Update TestNg version 7.1.0
+** issue #84 Update DbUnit Version 2.7.0
+
 ==  Flyway-Test-Extensions 6.3.3 (2020-04-19) ==
 
 * Changes
