@@ -5,7 +5,8 @@
 * Changes
 ** issue #81 Update Spring Framework Version 5.2.6
 ** issue #84 Update TestNg version 7.1.0
-** issue #82 Update DbUnit Version 2.7.0
+** issue #82 Update DbUnit Version 2.7.
+** issue #85 Update Spring Boot example to version 2.3.0
 
 ==  Flyway-Test-Extensions 6.3.3 (2020-04-19) ==
 
