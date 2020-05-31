@@ -1,6 +1,8 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version (6.4.0) ==
+== Unreleased Version (6.5.0) ==
+
+== Flyway-Test-Extensions 6.4.0 (2020-05-30) ==
 
 * Changes
 ** issue #81 Update Spring Framework Version 5.2.6
