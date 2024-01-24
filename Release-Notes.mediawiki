@@ -1,6 +1,12 @@
 =[[https://github.com/flyway/flyway-test-extensions/raw/master/image/logo-flyway-test-extensions.png]] flyway-test-extensions=
 
-== Unreleased Version 9.5.0 (2023-04-08) ==
+== Flyway-Test-Extensions Version 10.0.0 (2024-01-24) ==
+
+* Changes
+** issue #105 Update to Flywaz 10.0.0 version
+** issue #104 update script that signing and build will work on Mac OS
+
+== Flyway-Test-Extensions Version 9.5.0 (2023-04-08) ==
 
 * Changes
 ** issue #103 Update readme version
